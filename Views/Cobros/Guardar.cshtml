@@ -1,0 +1,201 @@
+﻿@model CondominiosMVC.Models.CobroFormViewModel
+@{
+    ViewBag.Title = Model.Titulo;
+    var idPersonaInicial = Model.IdPersona.HasValue ? Model.IdPersona.Value.ToString() : "0";
+    var idCasaInicial = Model.IdCasa.HasValue ? Model.IdCasa.Value.ToString() : "0";
+}
+
+<div class="container">
+    <h2>@Model.Titulo</h2>
+
+    @if (!string.IsNullOrWhiteSpace(Model.Mensaje))
+    {
+        <div class="alert alert-warning">@Model.Mensaje</div>
+    }
+
+    @using (Html.BeginForm("Guardar", "Cobros", FormMethod.Post, new { id = "myform" }))
+    {
+        @Html.HiddenFor(m => m.IdCobro)
+
+        <div class="row g-3">
+
+            <div class="col-md-6">
+                <label class="form-label">Cliente</label>
+                @if (Model.BloquearCliente)
+                {
+                    @Html.DropDownListFor(m => m.IdPersona, Model.Clientes, "Seleccione un cliente",
+                        new { @class = "form-select", id = "IdPersona", disabled = "disabled" })
+                    @Html.HiddenFor(m => m.IdPersona)
+                }
+                else
+                {
+                    @Html.DropDownListFor(m => m.IdPersona, Model.Clientes, "Seleccione un cliente",
+                        new { @class = "form-select", id = "IdPersona" })
+                }
+                @Html.ValidationMessageFor(m => m.IdPersona, "", new { @class = "text-danger" })
+            </div>
+
+            <div class="col-md-6">
+                <label class="form-label">Casa</label>
+                @if (Model.BloquearCasa)
+                {
+                    <select class="form-select" id="IdCasa" name="IdCasa" disabled="disabled">
+                        <option value="0">Seleccione una casa</option>
+                        @foreach (var item in Model.Casas)
+                        {
+                            <option value="@item.Value" @(item.Value == idCasaInicial ? "selected" : "")>@item.Text</option>
+                        }
+                    </select>
+                    @Html.HiddenFor(m => m.IdCasa)
+                }
+                else
+                {
+                    <select class="form-select" id="IdCasa" name="IdCasa">
+                        <option value="0">Seleccione una casa</option>
+                        @foreach (var item in Model.Casas)
+                        {
+                            <option value="@item.Value" @(item.Value == idCasaInicial ? "selected" : "")>@item.Text</option>
+                        }
+                    </select>
+                }
+                @Html.ValidationMessageFor(m => m.IdCasa, "", new { @class = "text-danger" })
+            </div>
+
+            <div class="col-md-6">
+                <label class="form-label">Año</label>
+                @if (Model.BloquearPeriodo)
+                {
+                    @Html.DropDownListFor(m => m.Anno, Model.Annos, "Seleccione un año",
+                        new { @class = "form-select", disabled = "disabled" })
+                    @Html.HiddenFor(m => m.Anno)
+                }
+                else
+                {
+                    @Html.DropDownListFor(m => m.Anno, Model.Annos, "Seleccione un año",
+                        new { @class = "form-select" })
+                }
+                @Html.ValidationMessageFor(m => m.Anno, "", new { @class = "text-danger" })
+            </div>
+
+            <div class="col-md-6">
+                <label class="form-label">Mes</label>
+                @if (Model.BloquearPeriodo)
+                {
+                    @Html.DropDownListFor(m => m.Mes, Model.Meses, "Seleccione un mes",
+                        new { @class = "form-select", disabled = "disabled" })
+                    @Html.HiddenFor(m => m.Mes)
+                }
+                else
+                {
+                    @Html.DropDownListFor(m => m.Mes, Model.Meses, "Seleccione un mes",
+                        new { @class = "form-select" })
+                }
+                @Html.ValidationMessageFor(m => m.Mes, "", new { @class = "text-danger" })
+            </div>
+
+            <div class="col-md-6">
+                <label class="form-label">Número de niños</label>
+                @Html.TextBoxFor(m => m.NumeroNinos, new { @class = "form-control", type = "number", min = "0", max = "20" })
+                @Html.ValidationMessageFor(m => m.NumeroNinos, "", new { @class = "text-danger" })
+            </div>
+
+            <div class="col-12">
+                <label class="form-label">Servicios</label>
+                <div class="border rounded p-3">
+                    @for (int i = 0; i < Model.Servicios.Count; i++)
+                    {
+                        var s = Model.Servicios[i];
+                        <div class="form-check">
+                            <input class="form-check-input"
+                                   type="checkbox"
+                                   name="ServiciosSeleccionados"
+                                   value="@s.IdServicio"
+                                   @(s.Seleccionado ? "checked" : "") />
+                            <label class="form-check-label">@s.Nombre — ₡@s.Precio.ToString("N2")</label>
+                        </div>
+                    }
+                </div>
+                <div id="servicios-error" class="text-danger" style="display:none;">Debe seleccionar al menos un servicio.</div>
+                @Html.ValidationMessageFor(m => m.ServiciosSeleccionados, "", new { @class = "text-danger" })
+            </div>
+
+            <div class="col-12 d-flex gap-2">
+                <button type="submit" class="btn btn-primary">Guardar</button>
+                @Html.ActionLink("Regresar", "Consultar", "Cobros", null, new { @class = "btn btn-secondary" })
+            </div>
+        </div>
+    }
+</div>
+
+@section scripts {
+    @Scripts.Render("~/bundles/jqueryval")
+    <script src="~/Scripts/ValidacionesGenericas.js"></script>
+    <script>
+
+        function cleanDropdown(ddl) {
+            ddl.empty();
+            ddl.append("<option value='0'>Seleccione una casa</option>");
+        }
+
+        function loadDropdown(url, parametros, ddl, selected) {
+            $.post(url, parametros, function (data) {
+                cleanDropdown(ddl);
+                $(data).each(function () {
+                    var option = new Option(this.value, this.id);
+                    if (this.id == selected) {
+                        option.selected = true;
+                    }
+                    ddl.append(option);
+                });
+            });
+        }
+
+        function cambios() {
+            @if (!Model.BloquearCliente)
+            {
+                <text>
+            $("#IdPersona").change(function () {
+                cleanDropdown($("#IdCasa"));
+                var idPersona = $(this).val();
+                if (idPersona != 0) {
+                    loadDropdown('@Url.Action("Casas", "Cobros")', { id: idPersona }, $("#IdCasa"), 0);
+                }
+            });
+                </text>
+            }
+        }
+
+        $(document).ready(function () {
+
+            @if (!Model.BloquearCasa && Model.IdPersona.HasValue)
+            {
+                <text>
+            loadDropdown('@Url.Action("Casas", "Cobros")', { id: @idPersonaInicial }, $("#IdCasa"), @idCasaInicial);
+                </text>
+            }
+
+            cambios();
+
+            $("#myform").validate({
+                rules: {
+                    'IdPersona':    { required: true, min: 1 },
+                    'IdCasa':       { required: true, min: 1 },
+                    'Anno':         { required: true, min: 1 },
+                    'Mes':          { required: true, min: 1 },
+                    'NumeroNinos':  { required: true, min: 0, max: 20 }
+                }
+            });
+
+            $("#myform").submit(function (e) {
+                var checkeados = $('input[name="ServiciosSeleccionados"]:checked').length;
+                if (checkeados < 1) {
+                    $("#servicios-error").show();
+                    e.preventDefault();
+                    return false;
+                } else {
+                    $("#servicios-error").hide();
+                }
+            });
+        });
+    </script>
+}

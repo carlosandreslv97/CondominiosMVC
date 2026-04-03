@@ -1,0 +1,178 @@
+C:\Users\carlo\OneDrive\Escritorio\Progra VI\Proyecto Progra VI\CondominiosMVC\bin\CondominiosMVC.dll.config
+C:\Users\carlo\OneDrive\Escritorio\Progra VI\Proyecto Progra VI\CondominiosMVC\bin\CondominiosMVC.dll
+C:\Users\carlo\OneDrive\Escritorio\Progra VI\Proyecto Progra VI\CondominiosMVC\bin\CondominiosMVC.pdb
+C:\Users\carlo\OneDrive\Escritorio\Progra VI\Proyecto Progra VI\CondominiosMVC\bin\roslyn\csc.exe
+C:\Users\carlo\OneDrive\Escritorio\Progra VI\Proyecto Progra VI\CondominiosMVC\bin\roslyn\csc.exe.config
+C:\Users\carlo\OneDrive\Escritorio\Progra VI\Proyecto Progra VI\CondominiosMVC\bin\roslyn\csc.rsp
+C:\Users\carlo\OneDrive\Escritorio\Progra VI\Proyecto Progra VI\CondominiosMVC\bin\roslyn\csi.exe
+C:\Users\carlo\OneDrive\Escritorio\Progra VI\Proyecto Progra VI\CondominiosMVC\bin\roslyn\csi.exe.config
+C:\Users\carlo\OneDrive\Escritorio\Progra VI\Proyecto Progra VI\CondominiosMVC\bin\roslyn\csi.rsp
+C:\Users\carlo\OneDrive\Escritorio\Progra VI\Proyecto Progra VI\CondominiosMVC\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+C:\Users\carlo\OneDrive\Escritorio\Progra VI\Proyecto Progra VI\CondominiosMVC\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\carlo\OneDrive\Escritorio\Progra VI\Proyecto Progra VI\CondominiosMVC\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+C:\Users\carlo\OneDrive\Escritorio\Progra VI\Proyecto Progra VI\CondominiosMVC\bin\roslyn\Microsoft.CodeAnalysis.dll
+C:\Users\carlo\OneDrive\Escritorio\Progra VI\Proyecto Progra VI\CondominiosMVC\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+C:\Users\carlo\OneDrive\Escritorio\Progra VI\Proyecto Progra VI\CondominiosMVC\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+C:\Users\carlo\OneDrive\Escritorio\Progra VI\Proyecto Progra VI\CondominiosMVC\bin\roslyn\Microsoft.CSharp.Core.targets
+C:\Users\carlo\OneDrive\Escritorio\Progra VI\Proyecto Progra VI\CondominiosMVC\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+C:\Users\carlo\OneDrive\Escritorio\Progra VI\Proyecto Progra VI\CondominiosMVC\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+C:\Users\carlo\OneDrive\Escritorio\Progra VI\Proyecto Progra VI\CondominiosMVC\bin\roslyn\Microsoft.Managed.Core.targets
+C:\Users\carlo\OneDrive\Escritorio\Progra VI\Proyecto Progra VI\CondominiosMVC\bin\roslyn\Microsoft.VisualBasic.Core.targets
+C:\Users\carlo\OneDrive\Escritorio\Progra VI\Proyecto Progra VI\CondominiosMVC\bin\roslyn\Microsoft.Win32.Primitives.dll
+C:\Users\carlo\OneDrive\Escritorio\Progra VI\Proyecto Progra VI\CondominiosMVC\bin\roslyn\System.AppContext.dll
+C:\Users\carlo\OneDrive\Escritorio\Progra VI\Proyecto Progra VI\CondominiosMVC\bin\roslyn\System.Collections.Immutable.dll
+C:\Users\carlo\OneDrive\Escritorio\Progra VI\Proyecto Progra VI\CondominiosMVC\bin\roslyn\System.Console.dll
+C:\Users\carlo\OneDrive\Escritorio\Progra VI\Proyecto Progra VI\CondominiosMVC\bin\roslyn\System.Diagnostics.DiagnosticSource.dll
+C:\Users\carlo\OneDrive\Escritorio\Progra VI\Proyecto Progra VI\CondominiosMVC\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+C:\Users\carlo\OneDrive\Escritorio\Progra VI\Proyecto Progra VI\CondominiosMVC\bin\roslyn\System.Diagnostics.StackTrace.dll
+C:\Users\carlo\OneDrive\Escritorio\Progra VI\Proyecto Progra VI\CondominiosMVC\bin\roslyn\System.Globalization.Calendars.dll
+C:\Users\carlo\OneDrive\Escritorio\Progra VI\Proyecto Progra VI\CondominiosMVC\bin\roslyn\System.IO.Compression.dll
+C:\Users\carlo\OneDrive\Escritorio\Progra VI\Proyecto Progra VI\CondominiosMVC\bin\roslyn\System.IO.Compression.ZipFile.dll
+C:\Users\carlo\OneDrive\Escritorio\Progra VI\Proyecto Progra VI\CondominiosMVC\bin\roslyn\System.IO.FileSystem.dll
+C:\Users\carlo\OneDrive\Escritorio\Progra VI\Proyecto Progra VI\CondominiosMVC\bin\roslyn\System.IO.FileSystem.Primitives.dll
+C:\Users\carlo\OneDrive\Escritorio\Progra VI\Proyecto Progra VI\CondominiosMVC\bin\roslyn\System.Net.Http.dll
+C:\Users\carlo\OneDrive\Escritorio\Progra VI\Proyecto Progra VI\CondominiosMVC\bin\roslyn\System.Net.Sockets.dll
+C:\Users\carlo\OneDrive\Escritorio\Progra VI\Proyecto Progra VI\CondominiosMVC\bin\roslyn\System.Reflection.Metadata.dll
+C:\Users\carlo\OneDrive\Escritorio\Progra VI\Proyecto Progra VI\CondominiosMVC\bin\roslyn\System.Runtime.InteropServices.RuntimeInformation.dll
+C:\Users\carlo\OneDrive\Escritorio\Progra VI\Proyecto Progra VI\CondominiosMVC\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+C:\Users\carlo\OneDrive\Escritorio\Progra VI\Proyecto Progra VI\CondominiosMVC\bin\roslyn\System.Security.Cryptography.Encoding.dll
+C:\Users\carlo\OneDrive\Escritorio\Progra VI\Proyecto Progra VI\CondominiosMVC\bin\roslyn\System.Security.Cryptography.Primitives.dll
+C:\Users\carlo\OneDrive\Escritorio\Progra VI\Proyecto Progra VI\CondominiosMVC\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+C:\Users\carlo\OneDrive\Escritorio\Progra VI\Proyecto Progra VI\CondominiosMVC\bin\roslyn\System.Text.Encoding.CodePages.dll
+C:\Users\carlo\OneDrive\Escritorio\Progra VI\Proyecto Progra VI\CondominiosMVC\bin\roslyn\System.Threading.Tasks.Extensions.dll
+C:\Users\carlo\OneDrive\Escritorio\Progra VI\Proyecto Progra VI\CondominiosMVC\bin\roslyn\System.ValueTuple.dll
+C:\Users\carlo\OneDrive\Escritorio\Progra VI\Proyecto Progra VI\CondominiosMVC\bin\roslyn\System.Xml.ReaderWriter.dll
+C:\Users\carlo\OneDrive\Escritorio\Progra VI\Proyecto Progra VI\CondominiosMVC\bin\roslyn\System.Xml.XmlDocument.dll
+C:\Users\carlo\OneDrive\Escritorio\Progra VI\Proyecto Progra VI\CondominiosMVC\bin\roslyn\System.Xml.XPath.dll
+C:\Users\carlo\OneDrive\Escritorio\Progra VI\Proyecto Progra VI\CondominiosMVC\bin\roslyn\System.Xml.XPath.XDocument.dll
+C:\Users\carlo\OneDrive\Escritorio\Progra VI\Proyecto Progra VI\CondominiosMVC\bin\roslyn\vbc.exe
+C:\Users\carlo\OneDrive\Escritorio\Progra VI\Proyecto Progra VI\CondominiosMVC\bin\roslyn\vbc.exe.config
+C:\Users\carlo\OneDrive\Escritorio\Progra VI\Proyecto Progra VI\CondominiosMVC\bin\roslyn\vbc.rsp
+C:\Users\carlo\OneDrive\Escritorio\Progra VI\Proyecto Progra VI\CondominiosMVC\bin\roslyn\VBCSCompiler.exe
+C:\Users\carlo\OneDrive\Escritorio\Progra VI\Proyecto Progra VI\CondominiosMVC\bin\roslyn\VBCSCompiler.exe.config
+C:\Users\carlo\OneDrive\Escritorio\Progra VI\Proyecto Progra VI\CondominiosMVC\bin\Antlr3.Runtime.dll
+C:\Users\carlo\OneDrive\Escritorio\Progra VI\Proyecto Progra VI\CondominiosMVC\bin\linq2db.dll
+C:\Users\carlo\OneDrive\Escritorio\Progra VI\Proyecto Progra VI\CondominiosMVC\bin\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\carlo\OneDrive\Escritorio\Progra VI\Proyecto Progra VI\CondominiosMVC\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+C:\Users\carlo\OneDrive\Escritorio\Progra VI\Proyecto Progra VI\CondominiosMVC\bin\Microsoft.Web.Infrastructure.dll
+C:\Users\carlo\OneDrive\Escritorio\Progra VI\Proyecto Progra VI\CondominiosMVC\bin\Newtonsoft.Json.dll
+C:\Users\carlo\OneDrive\Escritorio\Progra VI\Proyecto Progra VI\CondominiosMVC\bin\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\carlo\OneDrive\Escritorio\Progra VI\Proyecto Progra VI\CondominiosMVC\bin\System.Threading.Tasks.Extensions.dll
+C:\Users\carlo\OneDrive\Escritorio\Progra VI\Proyecto Progra VI\CondominiosMVC\bin\System.Web.Helpers.dll
+C:\Users\carlo\OneDrive\Escritorio\Progra VI\Proyecto Progra VI\CondominiosMVC\bin\System.Web.Mvc.dll
+C:\Users\carlo\OneDrive\Escritorio\Progra VI\Proyecto Progra VI\CondominiosMVC\bin\System.Web.Optimization.dll
+C:\Users\carlo\OneDrive\Escritorio\Progra VI\Proyecto Progra VI\CondominiosMVC\bin\System.Web.Razor.dll
+C:\Users\carlo\OneDrive\Escritorio\Progra VI\Proyecto Progra VI\CondominiosMVC\bin\System.Web.WebPages.Deployment.dll
+C:\Users\carlo\OneDrive\Escritorio\Progra VI\Proyecto Progra VI\CondominiosMVC\bin\System.Web.WebPages.dll
+C:\Users\carlo\OneDrive\Escritorio\Progra VI\Proyecto Progra VI\CondominiosMVC\bin\System.Web.WebPages.Razor.dll
+C:\Users\carlo\OneDrive\Escritorio\Progra VI\Proyecto Progra VI\CondominiosMVC\bin\WebGrease.dll
+C:\Users\carlo\OneDrive\Escritorio\Progra VI\Proyecto Progra VI\CondominiosMVC\bin\linq2db.pdb
+C:\Users\carlo\OneDrive\Escritorio\Progra VI\Proyecto Progra VI\CondominiosMVC\bin\linq2db.xml
+C:\Users\carlo\OneDrive\Escritorio\Progra VI\Proyecto Progra VI\CondominiosMVC\bin\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Users\carlo\OneDrive\Escritorio\Progra VI\Proyecto Progra VI\CondominiosMVC\bin\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\carlo\OneDrive\Escritorio\Progra VI\Proyecto Progra VI\CondominiosMVC\bin\System.Threading.Tasks.Extensions.xml
+C:\Users\carlo\OneDrive\Escritorio\Progra VI\Proyecto Progra VI\CondominiosMVC\bin\System.Web.Helpers.xml
+C:\Users\carlo\OneDrive\Escritorio\Progra VI\Proyecto Progra VI\CondominiosMVC\bin\System.Web.Mvc.xml
+C:\Users\carlo\OneDrive\Escritorio\Progra VI\Proyecto Progra VI\CondominiosMVC\bin\System.Web.Optimization.xml
+C:\Users\carlo\OneDrive\Escritorio\Progra VI\Proyecto Progra VI\CondominiosMVC\bin\System.Web.Razor.xml
+C:\Users\carlo\OneDrive\Escritorio\Progra VI\Proyecto Progra VI\CondominiosMVC\bin\System.Web.WebPages.xml
+C:\Users\carlo\OneDrive\Escritorio\Progra VI\Proyecto Progra VI\CondominiosMVC\bin\System.Web.WebPages.Deployment.xml
+C:\Users\carlo\OneDrive\Escritorio\Progra VI\Proyecto Progra VI\CondominiosMVC\bin\System.Web.WebPages.Razor.xml
+C:\Users\carlo\OneDrive\Escritorio\Progra VI\Proyecto Progra VI\CondominiosMVC\bin\Newtonsoft.Json.xml
+C:\Users\carlo\OneDrive\Escritorio\Progra VI\Proyecto Progra VI\CondominiosMVC\bin\Antlr3.Runtime.pdb
+C:\Users\carlo\OneDrive\Escritorio\Progra VI\Proyecto Progra VI\CondominiosMVC\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+C:\Users\carlo\OneDrive\Escritorio\Progra VI\Proyecto Progra VI\CondominiosMVC\obj\Debug\CondominiosMVC.csproj.AssemblyReference.cache
+C:\Users\carlo\OneDrive\Escritorio\Progra VI\Proyecto Progra VI\CondominiosMVC\obj\Debug\CondominiosMVC.csproj.CoreCompileInputs.cache
+C:\Users\carlo\OneDrive\Escritorio\Progra VI\Proyecto Progra VI\CondominiosMVC\obj\Debug\Condomin.87F6DB80.Up2Date
+C:\Users\carlo\OneDrive\Escritorio\Progra VI\Proyecto Progra VI\CondominiosMVC\obj\Debug\CondominiosMVC.dll
+C:\Users\carlo\OneDrive\Escritorio\Progra VI\Proyecto Progra VI\CondominiosMVC\obj\Debug\CondominiosMVC.pdb
+C:\Users\carlo\OneDrive\Escritorio\Progra VI\Proyecto Progra VI\CondominiosMVC\bin\Microsoft.VisualStudio.DebuggerVisualizers.dll
+C:\Users\carlo\Music\CondominiosMVC\bin\CondominiosMVC.dll.config
+C:\Users\carlo\Music\CondominiosMVC\bin\CondominiosMVC.dll
+C:\Users\carlo\Music\CondominiosMVC\bin\CondominiosMVC.pdb
+C:\Users\carlo\Music\CondominiosMVC\bin\roslyn\csc.exe
+C:\Users\carlo\Music\CondominiosMVC\bin\roslyn\csc.exe.config
+C:\Users\carlo\Music\CondominiosMVC\bin\roslyn\csc.rsp
+C:\Users\carlo\Music\CondominiosMVC\bin\roslyn\csi.exe
+C:\Users\carlo\Music\CondominiosMVC\bin\roslyn\csi.exe.config
+C:\Users\carlo\Music\CondominiosMVC\bin\roslyn\csi.rsp
+C:\Users\carlo\Music\CondominiosMVC\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+C:\Users\carlo\Music\CondominiosMVC\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\carlo\Music\CondominiosMVC\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+C:\Users\carlo\Music\CondominiosMVC\bin\roslyn\Microsoft.CodeAnalysis.dll
+C:\Users\carlo\Music\CondominiosMVC\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+C:\Users\carlo\Music\CondominiosMVC\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+C:\Users\carlo\Music\CondominiosMVC\bin\roslyn\Microsoft.CSharp.Core.targets
+C:\Users\carlo\Music\CondominiosMVC\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+C:\Users\carlo\Music\CondominiosMVC\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+C:\Users\carlo\Music\CondominiosMVC\bin\roslyn\Microsoft.Managed.Core.targets
+C:\Users\carlo\Music\CondominiosMVC\bin\roslyn\Microsoft.VisualBasic.Core.targets
+C:\Users\carlo\Music\CondominiosMVC\bin\roslyn\Microsoft.Win32.Primitives.dll
+C:\Users\carlo\Music\CondominiosMVC\bin\roslyn\System.AppContext.dll
+C:\Users\carlo\Music\CondominiosMVC\bin\roslyn\System.Collections.Immutable.dll
+C:\Users\carlo\Music\CondominiosMVC\bin\roslyn\System.Console.dll
+C:\Users\carlo\Music\CondominiosMVC\bin\roslyn\System.Diagnostics.DiagnosticSource.dll
+C:\Users\carlo\Music\CondominiosMVC\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+C:\Users\carlo\Music\CondominiosMVC\bin\roslyn\System.Diagnostics.StackTrace.dll
+C:\Users\carlo\Music\CondominiosMVC\bin\roslyn\System.Globalization.Calendars.dll
+C:\Users\carlo\Music\CondominiosMVC\bin\roslyn\System.IO.Compression.dll
+C:\Users\carlo\Music\CondominiosMVC\bin\roslyn\System.IO.Compression.ZipFile.dll
+C:\Users\carlo\Music\CondominiosMVC\bin\roslyn\System.IO.FileSystem.dll
+C:\Users\carlo\Music\CondominiosMVC\bin\roslyn\System.IO.FileSystem.Primitives.dll
+C:\Users\carlo\Music\CondominiosMVC\bin\roslyn\System.Net.Http.dll
+C:\Users\carlo\Music\CondominiosMVC\bin\roslyn\System.Net.Sockets.dll
+C:\Users\carlo\Music\CondominiosMVC\bin\roslyn\System.Reflection.Metadata.dll
+C:\Users\carlo\Music\CondominiosMVC\bin\roslyn\System.Runtime.InteropServices.RuntimeInformation.dll
+C:\Users\carlo\Music\CondominiosMVC\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+C:\Users\carlo\Music\CondominiosMVC\bin\roslyn\System.Security.Cryptography.Encoding.dll
+C:\Users\carlo\Music\CondominiosMVC\bin\roslyn\System.Security.Cryptography.Primitives.dll
+C:\Users\carlo\Music\CondominiosMVC\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+C:\Users\carlo\Music\CondominiosMVC\bin\roslyn\System.Text.Encoding.CodePages.dll
+C:\Users\carlo\Music\CondominiosMVC\bin\roslyn\System.Threading.Tasks.Extensions.dll
+C:\Users\carlo\Music\CondominiosMVC\bin\roslyn\System.ValueTuple.dll
+C:\Users\carlo\Music\CondominiosMVC\bin\roslyn\System.Xml.ReaderWriter.dll
+C:\Users\carlo\Music\CondominiosMVC\bin\roslyn\System.Xml.XmlDocument.dll
+C:\Users\carlo\Music\CondominiosMVC\bin\roslyn\System.Xml.XPath.dll
+C:\Users\carlo\Music\CondominiosMVC\bin\roslyn\System.Xml.XPath.XDocument.dll
+C:\Users\carlo\Music\CondominiosMVC\bin\roslyn\vbc.exe
+C:\Users\carlo\Music\CondominiosMVC\bin\roslyn\vbc.exe.config
+C:\Users\carlo\Music\CondominiosMVC\bin\roslyn\vbc.rsp
+C:\Users\carlo\Music\CondominiosMVC\bin\roslyn\VBCSCompiler.exe
+C:\Users\carlo\Music\CondominiosMVC\bin\roslyn\VBCSCompiler.exe.config
+C:\Users\carlo\Music\CondominiosMVC\bin\Antlr3.Runtime.dll
+C:\Users\carlo\Music\CondominiosMVC\bin\linq2db.dll
+C:\Users\carlo\Music\CondominiosMVC\bin\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\carlo\Music\CondominiosMVC\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+C:\Users\carlo\Music\CondominiosMVC\bin\Microsoft.VisualStudio.DebuggerVisualizers.dll
+C:\Users\carlo\Music\CondominiosMVC\bin\Microsoft.Web.Infrastructure.dll
+C:\Users\carlo\Music\CondominiosMVC\bin\Newtonsoft.Json.dll
+C:\Users\carlo\Music\CondominiosMVC\bin\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\carlo\Music\CondominiosMVC\bin\System.Threading.Tasks.Extensions.dll
+C:\Users\carlo\Music\CondominiosMVC\bin\System.Web.Helpers.dll
+C:\Users\carlo\Music\CondominiosMVC\bin\System.Web.Mvc.dll
+C:\Users\carlo\Music\CondominiosMVC\bin\System.Web.Optimization.dll
+C:\Users\carlo\Music\CondominiosMVC\bin\System.Web.Razor.dll
+C:\Users\carlo\Music\CondominiosMVC\bin\System.Web.WebPages.Deployment.dll
+C:\Users\carlo\Music\CondominiosMVC\bin\System.Web.WebPages.dll
+C:\Users\carlo\Music\CondominiosMVC\bin\System.Web.WebPages.Razor.dll
+C:\Users\carlo\Music\CondominiosMVC\bin\WebGrease.dll
+C:\Users\carlo\Music\CondominiosMVC\bin\linq2db.pdb
+C:\Users\carlo\Music\CondominiosMVC\bin\linq2db.xml
+C:\Users\carlo\Music\CondominiosMVC\bin\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Users\carlo\Music\CondominiosMVC\bin\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\carlo\Music\CondominiosMVC\bin\System.Threading.Tasks.Extensions.xml
+C:\Users\carlo\Music\CondominiosMVC\bin\System.Web.Helpers.xml
+C:\Users\carlo\Music\CondominiosMVC\bin\System.Web.Mvc.xml
+C:\Users\carlo\Music\CondominiosMVC\bin\System.Web.Optimization.xml
+C:\Users\carlo\Music\CondominiosMVC\bin\System.Web.Razor.xml
+C:\Users\carlo\Music\CondominiosMVC\bin\System.Web.WebPages.xml
+C:\Users\carlo\Music\CondominiosMVC\bin\System.Web.WebPages.Deployment.xml
+C:\Users\carlo\Music\CondominiosMVC\bin\System.Web.WebPages.Razor.xml
+C:\Users\carlo\Music\CondominiosMVC\bin\Newtonsoft.Json.xml
+C:\Users\carlo\Music\CondominiosMVC\bin\Antlr3.Runtime.pdb
+C:\Users\carlo\Music\CondominiosMVC\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+C:\Users\carlo\Music\CondominiosMVC\obj\Debug\CondominiosMVC.csproj.AssemblyReference.cache
+C:\Users\carlo\Music\CondominiosMVC\obj\Debug\CondominiosMVC.csproj.CoreCompileInputs.cache
+C:\Users\carlo\Music\CondominiosMVC\obj\Debug\Condomin.87F6DB80.Up2Date
+C:\Users\carlo\Music\CondominiosMVC\obj\Debug\CondominiosMVC.dll
+C:\Users\carlo\Music\CondominiosMVC\obj\Debug\CondominiosMVC.pdb

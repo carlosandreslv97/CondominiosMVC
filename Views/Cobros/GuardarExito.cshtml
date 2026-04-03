@@ -1,0 +1,32 @@
+﻿@{
+    var esEdicion = (bool)(ViewBag.EsEdicion ?? false);
+    ViewBag.Title = esEdicion ? "Cobro modificado" : "Cobro creado";
+}
+
+<div class="container mt-4">
+    <div class="row justify-content-center">
+        <div class="col-md-6">
+            <div class="card border-success shadow-sm">
+                <div class="card-body text-center py-5">
+
+                    <i class="bi bi-check-circle-fill text-success" style="font-size:3.5rem;"></i>
+
+                    <h4 class="mt-3 fw-bold text-success">
+                        @(esEdicion ? "¡Cobro modificado exitosamente!" : "¡Cobro creado exitosamente!")
+                    </h4>
+
+                    <p class="text-muted mt-2">
+                        @(esEdicion
+                            ? "Los cambios en el cobro han sido guardados correctamente."
+                            : "El cobro ha sido registrado correctamente en el sistema.")
+                    </p>
+
+                    <a href="@Url.Action("Consultar", "Cobros")" class="btn btn-primary mt-3 px-4">
+                        Volver a Consultar Cobros
+                    </a>
+
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

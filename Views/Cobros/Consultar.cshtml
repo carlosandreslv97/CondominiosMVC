@@ -1,0 +1,140 @@
+﻿@model CondominiosMVC.Models.CobrosConsultarViewModel
+@{
+    ViewBag.Title = Model.Titulo;
+    var esEmpleado = Model.EsEmpleado;
+    var cultura = new System.Globalization.CultureInfo("es-CR");
+}
+
+<div class="container">
+    <h2>@Model.Titulo</h2>
+
+    @if (TempData["MensajeError"] != null)
+    {
+        <div class="alert alert-warning alert-dismissible fade show" role="alert">
+            <strong>Acción no permitida:</strong> @TempData["MensajeError"]
+            <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Cerrar"></button>
+        </div>
+    }
+
+    @if (esEmpleado)
+    {
+        using (Html.BeginForm("Consultar", "Cobros", FormMethod.Post, new { id = "myform" }))
+        {
+            <div class="row g-3 align-items-end">
+                <div class="col-md-4">
+                    <label class="form-label">Seleccione un cliente</label>
+                    @Html.DropDownListFor(m => m.IdPersonaFiltro, Model.Clientes,
+                        "Seleccione un cliente", new { @class = "form-select" })
+                </div>
+
+                <div class="col-md-4">
+                    <label class="form-label">Seleccione un año</label>
+                    @Html.DropDownListFor(m => m.AnnoFiltro, Model.Annos,
+                        "Seleccione un año", new { @class = "form-select" })
+                </div>
+
+                <div class="col-md-4">
+                    <label class="form-label">Seleccione un mes</label>
+                    @Html.DropDownListFor(m => m.MesFiltro, Model.Meses,
+                        "Seleccione un mes", new { @class = "form-select" })
+                </div>
+
+                <div class="col-12">
+                    <button class="btn btn-primary" type="submit">Consultar</button>
+                </div>
+            </div>
+        }
+        <hr />
+    }
+
+    @Html.ActionLink("Nuevo Cobro", "Guardar", "Cobros", null, new { @class = "btn btn-info mb-3" })
+
+    <div class="table-responsive">
+        <table class="table table-bordered table-striped">
+            <thead>
+                <tr>
+                    <th class="text-center fw-bold"># Cobro</th>
+                    @if (esEmpleado)
+                    {
+                        <th class="text-start fw-bold">Cliente</th>
+                    }
+                    <th class="text-center fw-bold">Casa</th>
+                    <th class="text-center fw-bold">Periodo</th>
+                    <th class="text-center fw-bold">Estado</th>
+                    <th class="text-center fw-bold">Consultar</th>
+                </tr>
+            </thead>
+            <tbody>
+                @foreach (var c in Model.Cobros)
+                {
+                    var nombreMes = System.Globalization.CultureInfo.CurrentCulture.TextInfo
+                        .ToTitleCase(cultura.DateTimeFormat.GetMonthName(c.Mes));
+                    <tr>
+                        <td class="text-center">@c.IdCobro</td>
+                        @if (esEmpleado)
+                        {
+                            <td class="text-start">@c.Propietario</td>
+                        }
+                        <td class="text-center">@c.NombreCasa</td>
+                        <td class="text-center">@(nombreMes + " - " + c.Anno)</td>
+                        <td class="text-center">@c.Estado</td>
+                        <td class="text-center">
+                            <a href="#" class="link-primary ver-detalle" data-id="@c.IdCobro">Consultar</a>
+                        </td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+    </div>
+</div>
+
+<div class="modal fade" id="modalDetalleCobro" tabindex="-1" aria-labelledby="modalDetalleLabel" aria-hidden="true">
+    <div class="modal-dialog modal-xl modal-dialog-scrollable">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title fw-bold" id="modalDetalleLabel">Detalle del cobro</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+            </div>
+            <div class="modal-body" id="modalDetalleBody">
+                <div class="text-center py-4">
+                    <div class="spinner-border text-primary" role="status">
+                        <span class="visually-hidden">Cargando...</span>
+                    </div>
+                </div>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+@section scripts {
+    <script>
+        document.querySelectorAll('.ver-detalle').forEach(function (link) {
+            link.addEventListener('click', function (e) {
+                e.preventDefault();
+                var idCobro = this.getAttribute('data-id');
+                var modalBody = document.getElementById('modalDetalleBody');
+                var modalEl = document.getElementById('modalDetalleCobro');
+
+                modalBody.innerHTML = '<div class="text-center py-4"><div class="spinner-border text-primary" role="status"></div></div>';
+
+                var modal = new bootstrap.Modal(modalEl);
+                modal.show();
+
+                fetch('@Url.Action("DetalleModal", "Cobros")?id=' + idCobro)
+                    .then(function (response) {
+                        if (!response.ok) throw new Error('Error al cargar el detalle.');
+                        return response.text();
+                    })
+                    .then(function (html) {
+                        modalBody.innerHTML = html;
+                    })
+                    .catch(function () {
+                        modalBody.innerHTML = '<div class="alert alert-danger">No se pudo cargar el detalle del cobro.</div>';
+                    });
+            });
+        });
+    </script>
+}

@@ -1,0 +1,49 @@
+﻿@model System.Collections.Generic.List<CondominiosMVC.Models.CasaModel>
+@{
+    ViewBag.Title = "Gestionar casas";
+}
+
+<div class="container">
+    <h2>Gestionar casas</h2>
+
+    <div class="mb-3">
+        @Html.ActionLink("Nueva Casa", "Guardar", "Casas", null, new { @class = "btn btn-primary" })
+    </div>
+
+    <div class="table-responsive">
+        <table class="table table-bordered table-striped">
+            <thead>
+                <tr>
+                    <th class="fw-bold text-center">Nombre de la casa</th>
+                    <th class="fw-bold text-center">Mts Cuadrados</th>
+                    <th class="fw-bold text-center">Núm. Habitaciones</th>
+                    <th class="fw-bold text-center">Núm. Baños</th>
+                    <th class="fw-bold text-start"># Propietario</th>
+                    <th class="fw-bold text-center">Fecha Construcción</th>
+                    <th class="fw-bold text-center">Estado</th>
+                    <th class="fw-bold text-center"></th>
+                </tr>
+            </thead>
+            <tbody>
+                @foreach (var c in Model)
+                {
+                    <tr>
+                        <td class="text-center">@c.NombreCasa</td>
+                        <td class="text-center">@c.MetrosCuadrados</td>
+                        <td class="text-center">@c.NumeroHabitaciones</td>
+                        <td class="text-center">@c.NumeroBanos</td>
+                        <td class="text-start">@c.Propietario</td>
+                        <td class="text-center">@c.FechaConstruccion.ToString("MM-dd-yyyy")</td>
+                        <td class="text-center">@c.EstadoTexto</td>
+                        <td class="text-center">
+                            @if (c.Estado)
+                            {
+                                @Html.ActionLink("Consultar", "Guardar", "Casas", new { id = c.IdCasa }, null)
+                            }
+                        </td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+    </div>
+</div>

@@ -1,0 +1,24 @@
+﻿@{
+    ViewBag.Title = "Resultado";
+    var tipo = (ViewBag.Tipo ?? "").ToString().Trim().ToLowerInvariant();
+
+    var mensaje = "Proceso realizado correctamente.";
+    if (tipo == "crear")
+    {
+        mensaje = "La casa fue registrada correctamente.";
+    }
+    else if (tipo == "editar")
+    {
+        mensaje = "La casa fue modificada correctamente.";
+    }
+    else if (tipo == "inactivar")
+    {
+        mensaje = "La casa fue inactivada correctamente.";
+    }
+}
+
+<div class="container">
+    <h2>Proceso realizado</h2>
+    <div class="alert alert-success">@mensaje</div>
+    @Html.ActionLink("Regresar", "Index", "Casas", null, new { @class = "btn btn-secondary" })
+</div>

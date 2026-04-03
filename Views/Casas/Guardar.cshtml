@@ -1,0 +1,185 @@
+﻿@model CondominiosMVC.Models.CasaFormViewModel
+@{
+    ViewBag.Title = Model.Titulo;
+    var edicion = Model.EsEdicion;
+    var idDueno = Model.IdPersona.HasValue ? Model.IdPersona.Value.ToString() : "0";
+}
+
+<div class="container">
+    <h2>@Model.Titulo</h2>
+
+    @if (!string.IsNullOrWhiteSpace(Model.Mensaje))
+    {
+        <div class="alert alert-warning">@Model.Mensaje</div>
+    }
+
+    @using (Html.BeginForm("Guardar", "Casas", FormMethod.Post, new { id = "myform" }))
+    {
+        @Html.HiddenFor(m => m.IdCasa)
+
+        <div class="row g-3">
+
+            <div class="col-md-6">
+                <label class="form-label">Nombre de la casa</label>
+                @if (edicion)
+                {
+                    @Html.TextBoxFor(m => m.NombreCasa, new { @class = "form-control", maxlength = "50", @readonly = "readonly" })
+                }
+                else
+                {
+                    @Html.TextBoxFor(m => m.NombreCasa, new { @class = "form-control", maxlength = "50" })
+                }
+                @Html.ValidationMessageFor(m => m.NombreCasa, "", new { @class = "text-danger" })
+            </div>
+
+            <div class="col-md-6">
+                <label class="form-label">Metros cuadrados</label>
+                @if (edicion)
+                {
+                    @Html.TextBoxFor(m => m.MetrosCuadrados, new { @class = "form-control", type = "number", step = "0.01", @readonly = "readonly" })
+                }
+                else
+                {
+                    @Html.TextBoxFor(m => m.MetrosCuadrados, new { @class = "form-control", type = "number", step = "0.01" })
+                }
+                @Html.ValidationMessageFor(m => m.MetrosCuadrados, "", new { @class = "text-danger" })
+            </div>
+
+            <div class="col-md-6">
+                <label class="form-label">Número de Habitaciones</label>
+                @Html.TextBoxFor(m => m.NumeroHabitaciones, new { @class = "form-control", type = "number", min = "1", max = "8" })
+                @Html.ValidationMessageFor(m => m.NumeroHabitaciones, "", new { @class = "text-danger" })
+            </div>
+
+            <div class="col-md-6">
+                <label class="form-label">Número de Baños</label>
+                @Html.TextBoxFor(m => m.NumeroBanos, new { @class = "form-control", type = "number", min = "1", max = "4" })
+                @Html.ValidationMessageFor(m => m.NumeroBanos, "", new { @class = "text-danger" })
+            </div>
+
+            <div class="col-md-6">
+                <label class="form-label">Precio (calculado automáticamente)</label>
+                @Html.TextBoxFor(m => m.Precio, "{0:F2}", new { @class = "form-control", id = "precioCalculado", @readonly = "readonly" })
+                <small class="text-muted">Calculado según fecha de construcción, metros cuadrados, habitaciones y baños.</small>
+                @Html.ValidationMessageFor(m => m.Precio, "", new { @class = "text-danger" })
+            </div>
+
+            <div class="col-md-6">
+                <label class="form-label">Dueño</label>
+                @if (edicion)
+                {
+                    <select class="form-select" id="IdPersona" name="IdPersona" disabled="disabled">
+                        <option value="0">Seleccione un dueño</option>
+                    </select>
+                    @Html.HiddenFor(m => m.IdPersona)
+                }
+                else
+                {
+                    <select class="form-select" id="IdPersona" name="IdPersona">
+                        <option value="0">Seleccione un dueño</option>
+                    </select>
+                }
+                @Html.ValidationMessageFor(m => m.IdPersona, "", new { @class = "text-danger" })
+            </div>
+
+            <div class="col-md-6">
+                <label class="form-label">Fecha Construcción</label>
+                @if (edicion)
+                {
+                    @Html.TextBoxFor(m => m.FechaConstruccion, "{0:yyyy-MM-dd}",
+                        new { @class = "form-control", type = "date", @readonly = "readonly" })
+                }
+                else
+                {
+                    @Html.TextBoxFor(m => m.FechaConstruccion, "{0:yyyy-MM-dd}",
+                        new { @class = "form-control", type = "date" })
+                }
+                @Html.ValidationMessageFor(m => m.FechaConstruccion, "", new { @class = "text-danger" })
+            </div>
+
+            <div class="col-12 d-flex gap-2 mt-2">
+                <button type="submit" class="btn btn-primary">Guardar</button>
+
+                @if (edicion && Model.PuedeInactivar)
+                {
+                    @Html.ActionLink("Inactivar", "Inactivar", "Casas",
+                        new { id = Model.IdCasa },
+                        new { @class = "btn btn-danger", onclick = "return confirm('¿Desea inactivar esta casa?');" })
+                }
+
+                @Html.ActionLink("Regresar", "Index", "Casas", null, new { @class = "btn btn-secondary" })
+            </div>
+        </div>
+    }
+</div>
+
+@if (!Model.EsEdicion)
+{
+    <script>
+        function calcularPrecio() {
+            var fecha = document.getElementById('FechaConstruccion').value;
+            var metros = parseFloat(document.getElementById('MetrosCuadrados').value) || 0;
+            var hab = parseInt(document.getElementById('NumeroHabitaciones').value) || 0;
+            var ban = parseInt(document.getElementById('NumeroBanos').value) || 0;
+
+            if (!fecha) { document.getElementById('precioCalculado').value = '0.00'; return; }
+
+            var anno = new Date(fecha).getFullYear();
+            var base = 0;
+            if (anno >= 1970 && anno <= 1989) base = 20000000;
+            else if (anno >= 1990 && anno <= 2009) base = 30000000;
+            else if (anno >= 2010 && anno <= 2029) base = 40000000;
+            else base = 30000000;
+
+            var precio = base + (hab * 2000000) + (ban * 500000) + (metros * 512);
+            document.getElementById('precioCalculado').value = precio.toFixed(2);
+        }
+
+        document.getElementById('FechaConstruccion').addEventListener('change', calcularPrecio);
+        document.getElementById('MetrosCuadrados').addEventListener('input', calcularPrecio);
+        document.getElementById('NumeroHabitaciones').addEventListener('input', calcularPrecio);
+        document.getElementById('NumeroBanos').addEventListener('input', calcularPrecio);
+    </script>
+}
+
+@section scripts {
+    @Scripts.Render("~/bundles/jqueryval")
+    <script src="~/Scripts/ValidacionesGenericas.js"></script>
+    <script>
+
+        function cleanDropdown(ddl) {
+            ddl.empty();
+            ddl.append("<option value='0'>Seleccione un dueño</option>");
+        }
+
+        function loadDropdown(url, parametros, ddl, selected) {
+            $.post(url, parametros, function (data) {
+                cleanDropdown(ddl);
+                $(data).each(function () {
+                    var option = new Option(this.value, this.id);
+                    if (this.id == selected) {
+                        option.selected = true;
+                    }
+                    ddl.append(option);
+                });
+            });
+        }
+
+        $(document).ready(function () {
+
+            var idDueno = @idDueno;
+            loadDropdown('@Url.Action("Duenos", "Casas")', {}, $('#IdPersona'), idDueno);
+
+            $("#myform").validate({
+                rules: {
+                    'NombreCasa':         { required: true, maxlength: 50 },
+                    'MetrosCuadrados':    { required: true, number: true, min: 0.01 },
+                    'NumeroHabitaciones': { required: true, digits: true, min: 1, max: 8 },
+                    'NumeroBanos':        { required: true, digits: true, min: 1, max: 4 },
+                    'IdPersona':          { required: true, min: 1 },
+                    'FechaConstruccion':  { required: true }
+                }
+            });
+        });
+    </script>
+}

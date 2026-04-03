@@ -1,0 +1,109 @@
+﻿@model CondominiosMVC.Models.ServicioFormViewModel
+@{
+    ViewBag.Title = Model.Titulo;
+    var edicion = Model.EsEdicion;
+    var idCategoria = Model.IdCategoria.HasValue ? Model.IdCategoria.Value.ToString() : "0";
+}
+
+<div class="container">
+    <h2>@Model.Titulo</h2>
+
+    @if (!string.IsNullOrWhiteSpace(Model.Mensaje))
+    {
+        <div class="alert alert-warning">@Model.Mensaje</div>
+    }
+
+    @using (Html.BeginForm("Guardar", "Servicios", FormMethod.Post, new { id = "myform" }))
+    {
+        @Html.HiddenFor(m => m.IdServicio)
+
+        <div class="row g-3">
+
+            <div class="col-md-6">
+                <label class="form-label">Nombre</label>
+                @if (edicion)
+                {
+                    @Html.TextBoxFor(m => m.Nombre, new { @class = "form-control", maxlength = "250", @readonly = "readonly" })
+                }
+                else
+                {
+                    @Html.TextBoxFor(m => m.Nombre, new { @class = "form-control", maxlength = "250" })
+                }
+                @Html.ValidationMessageFor(m => m.Nombre, "", new { @class = "text-danger" })
+            </div>
+
+            <div class="col-md-6">
+                <label class="form-label">Precio</label>
+                @Html.TextBoxFor(m => m.Precio, new { @class = "form-control", type = "number", step = "0.01", min = "0.01" })
+                @Html.ValidationMessageFor(m => m.Precio, "", new { @class = "text-danger" })
+            </div>
+
+            <div class="col-12">
+                <label class="form-label">Descripción</label>
+                @Html.TextAreaFor(m => m.Descripcion, 3, 1, new { @class = "form-control", maxlength = "250" })
+                @Html.ValidationMessageFor(m => m.Descripcion, "", new { @class = "text-danger" })
+            </div>
+
+            <div class="col-md-6">
+                <label class="form-label">Categoría</label>
+                <select class="form-select" id="IdCategoria" name="IdCategoria">
+                    <option value="0">Seleccione una categoría</option>
+                </select>
+                @Html.ValidationMessageFor(m => m.IdCategoria, "", new { @class = "text-danger" })
+            </div>
+
+            <div class="col-12 d-flex gap-2">
+                <button type="submit" class="btn btn-primary">Guardar</button>
+
+                @if (edicion)
+                {
+                    @Html.ActionLink("Inactivar", "Inactivar", "Servicios",
+                        new { id = Model.IdServicio },
+                        new { @class = "btn btn-danger", onclick = "return confirm('¿Desea inactivar este servicio?');" })
+                }
+
+                @Html.ActionLink("Regresar", "Index", "Servicios", null, new { @class = "btn btn-secondary" })
+            </div>
+        </div>
+    }
+</div>
+
+@section scripts {
+    @Scripts.Render("~/bundles/jqueryval")
+    <script src="~/Scripts/ValidacionesGenericas.js"></script>
+    <script>
+
+        function cleanDropdown(ddl) {
+            ddl.empty();
+            ddl.append("<option value='0'>Seleccione una categoría</option>");
+        }
+
+        function loadDropdown(url, parametros, ddl, selected) {
+            $.post(url, parametros, function (data) {
+                cleanDropdown(ddl);
+                $(data).each(function () {
+                    var option = new Option(this.value, this.id);
+                    if (this.id == selected) {
+                        option.selected = true;
+                    }
+                    ddl.append(option);
+                });
+            });
+        }
+
+        $(document).ready(function () {
+
+            var idCategoria = @idCategoria;
+            loadDropdown('@Url.Action("Categorias", "Servicios")', {}, $('#IdCategoria'), idCategoria);
+
+            $("#myform").validate({
+                rules: {
+                    'Nombre':      { required: true, maxlength: 250 },
+                    'Descripcion': { required: true, maxlength: 250 },
+                    'Precio':      { required: true, number: true, min: 0.01 },
+                    'IdCategoria': { required: true, min: 1 }
+                }
+            });
+        });
+    </script>
+}

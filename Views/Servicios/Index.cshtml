@@ -1,0 +1,45 @@
+﻿@model System.Collections.Generic.List<CondominiosMVC.Models.ServicioModel>
+@{
+    ViewBag.Title = "Gestionar servicios";
+}
+
+<div class="container">
+    <h2>Gestionar servicios</h2>
+
+    <div class="mb-3">
+        @Html.ActionLink("Nuevo Servicio", "Guardar", "Servicios", null, new { @class = "btn btn-primary" })
+    </div>
+
+    <div class="table-responsive">
+        <table class="table table-bordered table-striped">
+            <thead>
+                <tr>
+                    <th class="fw-bold text-center">Id</th>
+                    <th class="fw-bold text-center">Nombre</th>
+                    <th class="fw-bold text-center">Precio</th>
+                    <th class="fw-bold text-center">Categoría</th>
+                    <th class="fw-bold text-center">Estado</th>
+                    <th class="fw-bold text-center"></th>
+                </tr>
+            </thead>
+            <tbody>
+                @foreach (var s in Model)
+                {
+                    <tr>
+                        <td class="text-center">@s.IdServicio</td>
+                        <td class="text-center">@s.NombreServicio</td>
+                        <td class="text-center">@("₡" + s.Precio.ToString("N2"))</td>
+                        <td class="text-center">@s.NombreCategoria</td>
+                        <td class="text-center">@s.EstadoTexto</td>
+                        <td class="text-center">
+                            @if (s.Estado)
+                            {
+                                @Html.ActionLink("Consultar", "Guardar", "Servicios", new { id = s.IdServicio }, null)
+                            }
+                        </td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+    </div>
+</div>

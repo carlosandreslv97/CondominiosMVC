@@ -1,0 +1,56 @@
+﻿@{
+    ViewBag.Title = "Login";
+    Layout = "";
+}
+
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - Sistema de Condominios</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" />
+</head>
+<body>
+    <div class="container mt-5">
+        <div class="row justify-content-center">
+            <div class="col-md-4">
+                <h2 class="mb-4 text-center">Sistema de Condominios</h2>
+
+                @if (ViewBag.Mensaje != null)
+                {
+                    <div class="alert alert-danger">@ViewBag.Mensaje</div>
+                }
+
+                <form method="post" id="myform">
+                    <div class="mb-3">
+                        <label class="form-label">Email</label>
+                        <input class="form-control" type="text" name="email" />
+                    </div>
+
+                    <div class="mb-3">
+                        <label class="form-label">Clave</label>
+                        <input class="form-control" type="password" name="clave" />
+                    </div>
+
+                    <div class="d-grid">
+                        <button class="btn btn-primary" type="submit">Ingresar</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/jquery@3.7.0/dist/jquery.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/jquery-validation@1.19.5/dist/jquery.validate.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        $("#myform").validate({
+            rules: {
+                'email': { required: true, maxlength: 150 },
+                'clave': { required: true, maxlength: 255 }
+            }
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,94 @@
+﻿@model CondominiosMVC.Models.CobroDetalleViewModel
+@{
+    var puedePendiente = Model.PuedeAccionarPendiente;
+    var cultura = System.Globalization.CultureInfo.GetCultureInfo("es-CR");
+}
+
+<div class="row">
+    <div class="col-md-6">
+        <table class="table table-bordered table-sm">
+            <tbody>
+                <tr><th># Cobro</th>          <td>@Model.IdCobro</td></tr>
+                <tr><th>Propietario</th>       <td>@Model.Propietario</td></tr>
+                <tr><th>Nombre casa</th>       <td>@Model.NombreCasa</td></tr>
+                <tr><th>Precio Casa</th>       <td>₡@Model.PrecioCasa.ToString("N2")</td></tr>
+                <tr>
+                    <th>Periodo</th>
+                    <td>@cultura.DateTimeFormat.GetMonthName(Model.Mes) - @Model.Anno</td>
+                </tr>
+                <tr><th>Estado</th>            <td>@Model.Estado</td></tr>
+                <tr>
+                    <th>Fecha cancelación</th>
+                    <td>@(Model.FechaPagada.HasValue ? Model.FechaPagada.Value.ToString("dd/MM/yyyy") : "-")</td>
+                </tr>
+                <tr><th>Número de niños</th>   <td>@Model.NumeroNinos</td></tr>
+                <tr>
+                    <th>Monto</th>
+                    <td>$@Model.Monto.ToString("N2")</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <div class="card mb-3">
+            <div class="card-header fw-bold">Servicios</div>
+            <div class="card-body py-2">
+                @if (Model.Servicios.Count == 0)
+                {
+                    <span class="text-muted">No hay servicios ligados.</span>
+                }
+                else
+                {
+                    foreach (var s in Model.Servicios)
+                    {
+                        <div class="form-check">
+                            <input class="form-check-input" type="checkbox" checked="checked" disabled="disabled" />
+                            <label class="form-check-label">@s</label>
+                        </div>
+                    }
+                }
+            </div>
+        </div>
+
+        <div class="d-flex gap-2 flex-wrap">
+            @if (puedePendiente)
+            {
+                @Html.ActionLink("Editar", "Guardar", "Cobros", new { id = Model.IdCobro }, new { @class = "btn btn-primary btn-sm" })
+
+                <a href="@Url.Action("PagarCobro", "Cobros", new { id = Model.IdCobro })"
+                   class="btn btn-success btn-sm"
+                   onclick="return confirm('¿Desea cancelar este cobro?');">Pagar</a>
+
+                <a href="@Url.Action("EliminarCobro", "Cobros", new { id = Model.IdCobro })"
+                   class="btn btn-danger btn-sm"
+                   onclick="return confirm('¿Desea eliminar este cobro?');">Eliminar</a>
+            }
+        </div>
+    </div>
+
+    <div class="col-md-6">
+        <h6 class="fw-bold">Lista de acciones realizadas</h6>
+        <div class="table-responsive">
+            <table class="table table-bordered table-striped table-sm">
+                <thead class="table-dark">
+                    <tr>
+                        <th>Fecha</th>
+                        <th>Acción</th>
+                        <th>Detalle</th>
+                        <th>Realizado por</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    @foreach (var b in Model.Bitacora)
+                    {
+                        <tr>
+                            <td>@b.Fecha</td>
+                            <td>@b.Accion</td>
+                            <td>@b.Detalle</td>
+                            <td>@b.RealizadoPor</td>
+                        </tr>
+                    }
+                </tbody>
+            </table>
+        </div>
+    </div>
+</div>

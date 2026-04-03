@@ -1,0 +1,20 @@
+﻿@{
+    ViewBag.Title = "Mensaje";
+    var tipo = (ViewBag.Tipo ?? "").ToString().Trim().ToLowerInvariant();
+
+    var mensaje = "No se permite realizar esta acción.";
+    if (tipo == "inactiva")
+    {
+        mensaje = "La casa no puede ser modificada debido a que está inactiva.";
+    }
+    else if (tipo == "pendientes")
+    {
+        mensaje = "La casa no puede ser modificada debido a que existen cobros Pendientes asociados a la casa.";
+    }
+}
+
+<div class="container">
+    <h2>Información</h2>
+    <div class="alert alert-warning">@mensaje</div>
+    @Html.ActionLink("Regresar", "Index", "Casas", null, new { @class = "btn btn-secondary" })
+</div>
