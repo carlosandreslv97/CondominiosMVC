@@ -2,7 +2,7 @@
 
 namespace CondominiosMVC.Models
 {
-    public class CobroModel
+    public class CobroModel//Modelo para mostrar los cobros en la vista
     {
         public int IdCobro { get; set; }
         public int IdPersona { get; set; }

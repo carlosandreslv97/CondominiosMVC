@@ -2,7 +2,7 @@
 
 namespace CondominiosMVC.Models
 {
-    public class CasaModel
+    public class CasaModel//Modelo de datos para representar una casa en el sistema de condominios
     {
         public int IdCasa { get; set; }
         public string NombreCasa { get; set; }

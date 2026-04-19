@@ -2,6 +2,9 @@
     var esEdicion = (bool)(ViewBag.EsEdicion ?? false);
     ViewBag.Title = esEdicion ? "Cobro modificado" : "Cobro creado";
 }
+<!--Vista para mostrar un mensaje de éxito después de crear o modificar un cobro. El mensaje se determina en función de si se trata de una edición
+o una creación, utilizando el valor de ViewBag.EsEdicion. Se muestra un ícono de éxito, un título y una descripción, junto con un botón para volver a la página
+de consulta de cobros-->
 
 <div class="container mt-4">
     <div class="row justify-content-center">

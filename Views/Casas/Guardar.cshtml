@@ -12,7 +12,7 @@
     {
         <div class="alert alert-warning">@Model.Mensaje</div>
     }
-
+    <!-- el formulario se enviará a la acción Guardar del controlador casas. usando el metodo POST. -->
     @using (Html.BeginForm("Guardar", "Casas", FormMethod.Post, new { id = "myform" }))
     {
         @Html.HiddenFor(m => m.IdCasa)
@@ -112,6 +112,7 @@
         </div>
     }
 </div>
+<!--  el siguiente script se encarga de calcular el precio de la casa en tiempo real segun los criterios establecidos. solo se ativará si no es una edición. -->
 
 @if (!Model.EsEdicion)
 {
@@ -141,7 +142,7 @@
         document.getElementById('NumeroBanos').addEventListener('input', calcularPrecio);
     </script>
 }
-
+<!-- el siguiente script se encarga de cargar el dropdown de dueños desde el servidor y validar el formulario utilizando jquery validate. -->
 @section scripts {
     @Scripts.Render("~/bundles/jqueryval")
     <script src="~/Scripts/ValidacionesGenericas.js"></script>
@@ -164,7 +165,7 @@
                 });
             });
         }
-
+        // carga el dropdown de dueños al cargar la pagina.
         $(document).ready(function () {
 
             var idDueno = @idDueno;

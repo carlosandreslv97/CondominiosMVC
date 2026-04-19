@@ -1,6 +1,6 @@
 ﻿namespace CondominiosMVC.Models
 {
-    public class ServicioFormModel
+    public class ServicioFormModel// : DropdownInt
     {
         public int IdServicio { get; set; }
         public string Nombre { get; set; }

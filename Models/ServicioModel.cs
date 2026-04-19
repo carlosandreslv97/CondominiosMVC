@@ -10,6 +10,6 @@
         public string NombreCategoria { get; set; }
         public bool Estado { get; set; }
 
-        public string EstadoTexto => Estado ? "Activa" : "Inactiva";
+        public string EstadoTexto => Estado ? "Activa" : "Inactiva";// Propiedad calculada para mostrar el estado como texto
     }
 }

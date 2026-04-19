@@ -4,6 +4,7 @@
     var cultura = System.Globalization.CultureInfo.GetCultureInfo("es-CR");
 }
 
+<!--Modal para mostrar el detalle de un cobro específico, incluyendo información del cobro, servicios asociados y bitácora de acciones realizadas.-->
 <div class="row">
     <div class="col-md-6">
         <table class="table table-bordered table-sm">
@@ -29,6 +30,8 @@
             </tbody>
         </table>
 
+        <!--Sección para mostrar los servicios asociados al cobro, con opciones de edición y eliminación si el estado del cobro es "Pendiente".-->
+
         <div class="card mb-3">
             <div class="card-header fw-bold">Servicios</div>
             <div class="card-body py-2">
@@ -49,6 +52,7 @@
             </div>
         </div>
 
+        <!-- Opciones de acción para el cobro, disponibles solo si el estado es "Pendiente". Permiten editar, pagar o eliminar el cobro, con confirmaciones para las acciones de pago y eliminación.-->
         <div class="d-flex gap-2 flex-wrap">
             @if (puedePendiente)
             {
@@ -64,6 +68,7 @@
             }
         </div>
     </div>
+    <!-- Sección para mostrar la bitácora de acciones realizadas sobre el cobro, con detalles como fecha, acción, detalle y quién realizó la acción.-->
 
     <div class="col-md-6">
         <h6 class="fw-bold">Lista de acciones realizadas</h6>

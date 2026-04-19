@@ -4,7 +4,9 @@
     var idPersonaInicial = Model.IdPersona.HasValue ? Model.IdPersona.Value.ToString() : "0";
     var idCasaInicial = Model.IdCasa.HasValue ? Model.IdCasa.Value.ToString() : "0";
 }
-
+<!--Vista para crear o editar un cobro. Se muestra un formulario con los campos necesarios para registrar un cobro, como cliente,
+casa, periodo, número de niños y servicios. Si el modelo tiene valores para cliente, casa o periodo, esos campos se bloquean para
+ evitar cambios. Al enviar el formulario, se valida que se haya seleccionado al menos un servicio.-->
 <div class="container">
     <h2>@Model.Titulo</h2>
 
@@ -13,37 +15,40 @@
         <div class="alert alert-warning">@Model.Mensaje</div>
     }
 
-    @using (Html.BeginForm("Guardar", "Cobros", FormMethod.Post, new { id = "myform" }))
+    @using (Html.BeginForm("Guardar", "Cobros", FormMethod.Post, new { id = "myform" }))// El formulario se envía al método Guardar del controlador Cobros, utilizando el método POST
+                                                                                       // y con un id para facilitar la validación con jQuery.
     {
-        @Html.HiddenFor(m => m.IdCobro)
+        @Html.HiddenFor(m => m.IdCobro)// Campo oculto para almacenar el Id del cobro, útil para editar un cobro existente.
 
         <div class="row g-3">
 
             <div class="col-md-6">
                 <label class="form-label">Cliente</label>
-                @if (Model.BloquearCliente)
+                @if (Model.BloquearCliente)// Si el modelo indica que se debe bloquear el cliente, se muestra el dropdown deshabilitado y se agrega un campo oculto para enviar el valor seleccionado.
                 {
-                    @Html.DropDownListFor(m => m.IdPersona, Model.Clientes, "Seleccione un cliente",
+                    @Html.DropDownListFor(m => m.IdPersona, Model.Clientes, "Seleccione un cliente",// El dropdown se muestra pero está deshabilitado para evitar cambios.
                         new { @class = "form-select", id = "IdPersona", disabled = "disabled" })
                     @Html.HiddenFor(m => m.IdPersona)
                 }
                 else
                 {
-                    @Html.DropDownListFor(m => m.IdPersona, Model.Clientes, "Seleccione un cliente",
+                    @Html.DropDownListFor(m => m.IdPersona, Model.Clientes, "Seleccione un cliente",// El dropdown se muestra normalmente, permitiendo al usuario seleccionar un cliente.
                         new { @class = "form-select", id = "IdPersona" })
                 }
                 @Html.ValidationMessageFor(m => m.IdPersona, "", new { @class = "text-danger" })
             </div>
-
+            <!--Si el cliente está bloqueado pero no se ha seleccionado un cliente, se muestra un mensaje de error indicando que se debe seleccionar un cliente para cargar las casas.-->
             <div class="col-md-6">
                 <label class="form-label">Casa</label>
                 @if (Model.BloquearCasa)
                 {
                     <select class="form-select" id="IdCasa" name="IdCasa" disabled="disabled">
+
                         <option value="0">Seleccione una casa</option>
                         @foreach (var item in Model.Casas)
                         {
                             <option value="@item.Value" @(item.Value == idCasaInicial ? "selected" : "")>@item.Text</option>
+                            // Se muestra el dropdown de casas pero está deshabilitado para evitar cambios. Se selecciona la casa correspondiente al valor inicial.
                         }
                     </select>
                     @Html.HiddenFor(m => m.IdCasa)
@@ -59,6 +64,7 @@
                     </select>
                 }
                 @Html.ValidationMessageFor(m => m.IdCasa, "", new { @class = "text-danger" })
+                <!--Se muestra el mensaje de validación para el campo Casa, si es que hay algún error-->
             </div>
 
             <div class="col-md-6">
@@ -76,6 +82,8 @@
                 }
                 @Html.ValidationMessageFor(m => m.Anno, "", new { @class = "text-danger" })
             </div>
+            <!--Se muestra el dropdown para seleccionar el año, si el periodo está bloqueado se muestra deshabilitado y se agrega un campo oculto para enviar el valor seleccionado.
+            Se muestra el mensaje de validación para el campo Año, si es que hay algún error-->
 
             <div class="col-md-6">
                 <label class="form-label">Mes</label>
@@ -92,13 +100,13 @@
                 }
                 @Html.ValidationMessageFor(m => m.Mes, "", new { @class = "text-danger" })
             </div>
-
+            <!--Se muestra el dropdown para seleccionar el mes, si el periodo está bloqueado se muestra deshabilitado y se agrega un campo oculto para enviar el valor seleccionado.-->
             <div class="col-md-6">
                 <label class="form-label">Número de niños</label>
                 @Html.TextBoxFor(m => m.NumeroNinos, new { @class = "form-control", type = "number", min = "0", max = "20" })
                 @Html.ValidationMessageFor(m => m.NumeroNinos, "", new { @class = "text-danger" })
             </div>
-
+            <!--Se muestra un campo de texto para ingresar el número de niños, con validación para aceptar solo números entre 0 y 20. Se muestra el mensaje de validación para el campo Número de niños, si es que hay algún error.-->
             <div class="col-12">
                 <label class="form-label">Servicios</label>
                 <div class="border rounded p-3">
@@ -118,7 +126,8 @@
                 <div id="servicios-error" class="text-danger" style="display:none;">Debe seleccionar al menos un servicio.</div>
                 @Html.ValidationMessageFor(m => m.ServiciosSeleccionados, "", new { @class = "text-danger" })
             </div>
-
+            <!--Se muestra una lista de servicios con checkboxes para que el usuario pueda seleccionar los servicios que desea incluir en el cobro. Si no se selecciona ningún servicio, se muestra un mensaje de error indicando
+                que se debe seleccionar al menos un servicio. Se muestra el mensaje de validación para el campo ServiciosSeleccionados, si es que hay algún error.-->
             <div class="col-12 d-flex gap-2">
                 <button type="submit" class="btn btn-primary">Guardar</button>
                 @Html.ActionLink("Regresar", "Consultar", "Cobros", null, new { @class = "btn btn-secondary" })
@@ -130,72 +139,76 @@
 @section scripts {
     @Scripts.Render("~/bundles/jqueryval")
     <script src="~/Scripts/ValidacionesGenericas.js"></script>
+    <!--Script para validaciones genéricas, como validar que se haya seleccionado al menos un checkbox de servicios.-->
     <script>
 
-        function cleanDropdown(ddl) {
-            ddl.empty();
-            ddl.append("<option value='0'>Seleccione una casa</option>");
-        }
+                            function cleanDropdown(ddl) {
+                                ddl.empty();
+                                ddl.append("<option value='0'>Seleccione una casa</option>");
+                            }
 
-        function loadDropdown(url, parametros, ddl, selected) {
-            $.post(url, parametros, function (data) {
-                cleanDropdown(ddl);
-                $(data).each(function () {
-                    var option = new Option(this.value, this.id);
-                    if (this.id == selected) {
-                        option.selected = true;
-                    }
-                    ddl.append(option);
-                });
-            });
-        }
+        function loadDropdown(url, parametros, ddl, selected) {// Función para cargar un dropdown de forma asíncrona utilizando jQuery. Recibe la URL del endpoint,
+                                                                            //los parámetros a enviar, el dropdown a llenar y el valor seleccionado.
+                                $.post(url, parametros, function (data) {
+                                    cleanDropdown(ddl);
+                                    $(data).each(function () {
+                                        var option = new Option(this.value, this.id);
+                                        if (this.id == selected) {
+                                            option.selected = true;
+                                        }
+                                        ddl.append(option);
+                                    });
+                                });
+                            }
 
-        function cambios() {
-            @if (!Model.BloquearCliente)
-            {
-                <text>
-            $("#IdPersona").change(function () {
-                cleanDropdown($("#IdCasa"));
-                var idPersona = $(this).val();
-                if (idPersona != 0) {
-                    loadDropdown('@Url.Action("Casas", "Cobros")', { id: idPersona }, $("#IdCasa"), 0);
-                }
-            });
-                </text>
-            }
-        }
+        function cambios() {// Función para manejar los cambios en el dropdown de clientes. Si el cliente cambia, se limpia el dropdown de casas
+                                //y se carga nuevamente con las casas correspondientes al cliente seleccionado.
+                                @if (!Model.BloquearCliente)
+                                {
+                                    <text>
+                                $("#IdPersona").change(function () {
+                                    cleanDropdown($("#IdCasa"));
+                                    var idPersona = $(this).val();
+                                    if (idPersona != 0) {
+                                        loadDropdown('@Url.Action("Casas", "Cobros")', { id: idPersona }, $("#IdCasa"), 0);
+                                    }
+                                });
+                                    </text>
+                                }
+                            }
 
-        $(document).ready(function () {
+        $(document).ready(function () { // Al cargar la página, si el cliente no está bloqueado pero ya se tiene un cliente seleccionado, se carga el dropdown de casas
+                                        //con las casas correspondientes a ese cliente.
 
-            @if (!Model.BloquearCasa && Model.IdPersona.HasValue)
-            {
-                <text>
-            loadDropdown('@Url.Action("Casas", "Cobros")', { id: @idPersonaInicial }, $("#IdCasa"), @idCasaInicial);
-                </text>
-            }
+                                @if (!Model.BloquearCasa && Model.IdPersona.HasValue)
+                                {
+                                    <text>
+                                loadDropdown('@Url.Action("Casas", "Cobros")', { id: @idPersonaInicial }, $("#IdCasa"), @idCasaInicial);
+                                    </text>
+                                }
 
-            cambios();
-
-            $("#myform").validate({
-                rules: {
-                    'IdPersona':    { required: true, min: 1 },
-                    'IdCasa':       { required: true, min: 1 },
-                    'Anno':         { required: true, min: 1 },
-                    'Mes':          { required: true, min: 1 },
-                    'NumeroNinos':  { required: true, min: 0, max: 20 }
-                }
-            });
-
-            $("#myform").submit(function (e) {
-                var checkeados = $('input[name="ServiciosSeleccionados"]:checked').length;
-                if (checkeados < 1) {
-                    $("#servicios-error").show();
-                    e.preventDefault();
-                    return false;
-                } else {
-                    $("#servicios-error").hide();
-                }
-            });
-        });
+                                cambios();
+                                // Se llama a la función cambios para establecer el event listener en el dropdown de clientes.
+                                $("#myform").validate({
+                                    rules: {
+                                        'IdPersona':    { required: true, min: 1 },
+                                        'IdCasa':       { required: true, min: 1 },
+                                        'Anno':         { required: true, min: 1 },
+                                        'Mes':          { required: true, min: 1 },
+                                        'NumeroNinos':  { required: true, min: 0, max: 20 }
+                                    }
+                                });
+                                // Validación del formulario utilizando jQuery Validate. Se establecen reglas para cada campo, como que sean requeridos y que tengan un valor mínimo o máximo según corresponda.
+                                $("#myform").submit(function (e) {
+                                    var checkeados = $('input[name="ServiciosSeleccionados"]:checked').length;
+                                    if (checkeados < 1) {
+                                        $("#servicios-error").show();
+                                        e.preventDefault();
+                                        return false;
+                                    } else {
+                                        $("#servicios-error").hide();
+                                    }
+                                });
+                            });
     </script>
 }

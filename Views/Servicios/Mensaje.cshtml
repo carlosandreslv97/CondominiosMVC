@@ -1,4 +1,5 @@
 ﻿@{
+    // Establece el título de la página y determina el mensaje a mostrar según el tipo recibido en ViewBag.Tipo
     ViewBag.Title = "Mensaje";
     var tipo = (ViewBag.Tipo ?? "").ToString().Trim().ToLowerInvariant();
 
@@ -12,7 +13,7 @@
         mensaje = "El servicio no puede ser modificado debido a que existen cobros Pendientes asociados al servicio.";
     }
 }
-
+<!--Vista para mostrar mensajes informativos al usuario, dependiendo del tipo de mensaje que se quiera mostrar (inactiva, pendientes, etc.)-->
 <div class="container">
     <h2>Información</h2>
     <div class="alert alert-warning">@mensaje</div>

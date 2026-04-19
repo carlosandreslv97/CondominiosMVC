@@ -1,4 +1,5 @@
 ﻿@{
+
     ViewBag.Title = "Resultado";
     var tipo = (ViewBag.Tipo ?? "").ToString();
     var idCobro = (ViewBag.IdCobro ?? 0);
@@ -7,7 +8,9 @@
         ? $"El cobro #{idCobro} fue marcado como PAGADO correctamente."
         : $"El cobro #{idCobro} fue marcado como ELIMINADO correctamente.";
 }
-
+<!--Vista para mostrar un mensaje de éxito después de marcar un cobro como pagado o eliminado. El mensaje se determina en función del tipo de acción
+realizada (pagar o eliminar) y el ID del cobro afectado, utilizando los valores de ViewBag.Tipo e ViewBag.IdCobro.
+Se muestra un título, una alerta con el mensaje de éxito y un botón para regresar a la página de consulta de cobro-->
 <div class="container">
     <h2>Proceso realizado</h2>
 

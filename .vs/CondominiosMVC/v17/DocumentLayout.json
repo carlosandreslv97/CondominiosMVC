@@ -3,12 +3,32 @@
   "WorkspaceRootPath": "C:\\Users\\carlo\\Music\\CondominiosMVC\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{0603253A-2EC2-440B-B5A9-D2C7021D68F5}|CondominiosMVC.csproj|c:\\users\\carlo\\music\\condominiosmvc\\views\\shared\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{0603253A-2EC2-440B-B5A9-D2C7021D68F5}|CondominiosMVC.csproj|solutionrelative:views\\shared\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{0603253A-2EC2-440B-B5A9-D2C7021D68F5}|CondominiosMVC.csproj|c:\\users\\carlo\\music\\condominiosmvc\\controllers\\casascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0603253A-2EC2-440B-B5A9-D2C7021D68F5}|CondominiosMVC.csproj|solutionrelative:controllers\\casascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{0603253A-2EC2-440B-B5A9-D2C7021D68F5}|CondominiosMVC.csproj|C:\\Users\\carlo\\Music\\CondominiosMVC\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{0603253A-2EC2-440B-B5A9-D2C7021D68F5}|CondominiosMVC.csproj|solutionrelative:views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{0603253A-2EC2-440B-B5A9-D2C7021D68F5}|CondominiosMVC.csproj|C:\\Users\\carlo\\Music\\CondominiosMVC\\views\\authentication\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0603253A-2EC2-440B-B5A9-D2C7021D68F5}|CondominiosMVC.csproj|solutionrelative:views\\authentication\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0603253A-2EC2-440B-B5A9-D2C7021D68F5}|CondominiosMVC.csproj|C:\\Users\\carlo\\Music\\CondominiosMVC\\controllers\\servicioscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0603253A-2EC2-440B-B5A9-D2C7021D68F5}|CondominiosMVC.csproj|solutionrelative:controllers\\servicioscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0603253A-2EC2-440B-B5A9-D2C7021D68F5}|CondominiosMVC.csproj|C:\\Users\\carlo\\Music\\CondominiosMVC\\controllers\\cobroscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0603253A-2EC2-440B-B5A9-D2C7021D68F5}|CondominiosMVC.csproj|solutionrelative:controllers\\cobroscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0603253A-2EC2-440B-B5A9-D2C7021D68F5}|CondominiosMVC.csproj|C:\\Users\\carlo\\Music\\CondominiosMVC\\controllers\\authenticationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0603253A-2EC2-440B-B5A9-D2C7021D68F5}|CondominiosMVC.csproj|solutionrelative:controllers\\authenticationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0603253A-2EC2-440B-B5A9-D2C7021D68F5}|CondominiosMVC.csproj|C:\\Users\\carlo\\Music\\CondominiosMVC\\views\\servicios\\guardar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0603253A-2EC2-440B-B5A9-D2C7021D68F5}|CondominiosMVC.csproj|solutionrelative:views\\servicios\\guardar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0603253A-2EC2-440B-B5A9-D2C7021D68F5}|CondominiosMVC.csproj|C:\\Users\\carlo\\Music\\CondominiosMVC\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{0603253A-2EC2-440B-B5A9-D2C7021D68F5}|CondominiosMVC.csproj|solutionrelative:web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{0603253A-2EC2-440B-B5A9-D2C7021D68F5}|CondominiosMVC.csproj|C:\\Users\\carlo\\Music\\CondominiosMVC\\views\\servicios\\resultado.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
@@ -21,10 +41,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{0603253A-2EC2-440B-B5A9-D2C7021D68F5}|CondominiosMVC.csproj|C:\\Users\\carlo\\Music\\CondominiosMVC\\views\\servicios\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{0603253A-2EC2-440B-B5A9-D2C7021D68F5}|CondominiosMVC.csproj|solutionrelative:views\\servicios\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{0603253A-2EC2-440B-B5A9-D2C7021D68F5}|CondominiosMVC.csproj|C:\\Users\\carlo\\Music\\CondominiosMVC\\views\\servicios\\guardar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{0603253A-2EC2-440B-B5A9-D2C7021D68F5}|CondominiosMVC.csproj|solutionrelative:views\\servicios\\guardar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{0603253A-2EC2-440B-B5A9-D2C7021D68F5}|CondominiosMVC.csproj|C:\\Users\\carlo\\Music\\CondominiosMVC\\views\\cobros\\resultadoaccion.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
@@ -61,10 +77,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{0603253A-2EC2-440B-B5A9-D2C7021D68F5}|CondominiosMVC.csproj|C:\\Users\\carlo\\Music\\CondominiosMVC\\views\\casas\\guardar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{0603253A-2EC2-440B-B5A9-D2C7021D68F5}|CondominiosMVC.csproj|solutionrelative:views\\casas\\guardar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{0603253A-2EC2-440B-B5A9-D2C7021D68F5}|CondominiosMVC.csproj|C:\\Users\\carlo\\Music\\CondominiosMVC\\views\\authentication\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{0603253A-2EC2-440B-B5A9-D2C7021D68F5}|CondominiosMVC.csproj|solutionrelative:views\\authentication\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{0603253A-2EC2-440B-B5A9-D2C7021D68F5}|CondominiosMVC.csproj|C:\\Users\\carlo\\Music\\CondominiosMVC\\models\\serviciomodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -107,28 +119,16 @@
       "RelativeMoniker": "D:0:0:{0603253A-2EC2-440B-B5A9-D2C7021D68F5}|CondominiosMVC.csproj|solutionrelative:models\\casaformviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{0603253A-2EC2-440B-B5A9-D2C7021D68F5}|CondominiosMVC.csproj|C:\\Users\\carlo\\Music\\CondominiosMVC\\controllers\\servicioscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{0603253A-2EC2-440B-B5A9-D2C7021D68F5}|CondominiosMVC.csproj|solutionrelative:controllers\\servicioscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{0603253A-2EC2-440B-B5A9-D2C7021D68F5}|CondominiosMVC.csproj|C:\\Users\\carlo\\Music\\CondominiosMVC\\views\\shared\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0603253A-2EC2-440B-B5A9-D2C7021D68F5}|CondominiosMVC.csproj|solutionrelative:views\\shared\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{0603253A-2EC2-440B-B5A9-D2C7021D68F5}|CondominiosMVC.csproj|C:\\Users\\carlo\\Music\\CondominiosMVC\\controllers\\cobroscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{0603253A-2EC2-440B-B5A9-D2C7021D68F5}|CondominiosMVC.csproj|solutionrelative:controllers\\cobroscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{0603253A-2EC2-440B-B5A9-D2C7021D68F5}|CondominiosMVC.csproj|C:\\Users\\carlo\\Music\\CondominiosMVC\\controllers\\casascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{0603253A-2EC2-440B-B5A9-D2C7021D68F5}|CondominiosMVC.csproj|solutionrelative:controllers\\casascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{0603253A-2EC2-440B-B5A9-D2C7021D68F5}|CondominiosMVC.csproj|C:\\Users\\carlo\\Music\\CondominiosMVC\\controllers\\authenticationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{0603253A-2EC2-440B-B5A9-D2C7021D68F5}|CondominiosMVC.csproj|solutionrelative:controllers\\authenticationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{0603253A-2EC2-440B-B5A9-D2C7021D68F5}|CondominiosMVC.csproj|C:\\Users\\carlo\\Music\\CondominiosMVC\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0603253A-2EC2-440B-B5A9-D2C7021D68F5}|CondominiosMVC.csproj|solutionrelative:views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{0603253A-2EC2-440B-B5A9-D2C7021D68F5}|CondominiosMVC.csproj|C:\\Users\\carlo\\Music\\CondominiosMVC\\scripts\\jquery-3.7.0.slim.min.map||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
       "RelativeMoniker": "D:0:0:{0603253A-2EC2-440B-B5A9-D2C7021D68F5}|CondominiosMVC.csproj|solutionrelative:scripts\\jquery-3.7.0.slim.min.map||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{0603253A-2EC2-440B-B5A9-D2C7021D68F5}|CondominiosMVC.csproj|C:\\Users\\carlo\\Music\\CondominiosMVC\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
-      "RelativeMoniker": "D:0:0:{0603253A-2EC2-440B-B5A9-D2C7021D68F5}|CondominiosMVC.csproj|solutionrelative:web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{0603253A-2EC2-440B-B5A9-D2C7021D68F5}|CondominiosMVC.csproj|C:\\Users\\carlo\\Music\\CondominiosMVC\\models\\mydatabase.tt||{8B382828-6202-11D1-8870-0000F87579D2}",
@@ -210,27 +210,112 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "Error.cshtml",
-              "DocumentMoniker": "C:\\Users\\carlo\\Music\\CondominiosMVC\\Views\\Shared\\Error.cshtml",
-              "RelativeDocumentMoniker": "Views\\Shared\\Error.cshtml",
-              "ToolTip": "C:\\Users\\carlo\\Music\\CondominiosMVC\\Views\\Shared\\Error.cshtml",
-              "RelativeToolTip": "Views\\Shared\\Error.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-04-03T20:39:00.632Z",
+              "Title": "CasasController.cs",
+              "DocumentMoniker": "C:\\Users\\carlo\\Music\\CondominiosMVC\\Controllers\\CasasController.cs",
+              "RelativeDocumentMoniker": "Controllers\\CasasController.cs",
+              "ToolTip": "C:\\Users\\carlo\\Music\\CondominiosMVC\\Controllers\\CasasController.cs",
+              "RelativeToolTip": "Controllers\\CasasController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGUBAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-01T19:01:05.411Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "ResultadoAccion.cshtml",
-              "DocumentMoniker": "C:\\Users\\carlo\\Music\\CondominiosMVC\\Views\\Cobros\\ResultadoAccion.cshtml",
-              "RelativeDocumentMoniker": "Views\\Cobros\\ResultadoAccion.cshtml",
-              "ToolTip": "C:\\Users\\carlo\\Music\\CondominiosMVC\\Views\\Cobros\\ResultadoAccion.cshtml",
-              "RelativeToolTip": "Views\\Cobros\\ResultadoAccion.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "DocumentIndex": 3,
+              "Title": "CobrosController.cs",
+              "DocumentMoniker": "C:\\Users\\carlo\\Music\\CondominiosMVC\\Controllers\\CobrosController.cs",
+              "RelativeDocumentMoniker": "Controllers\\CobrosController.cs",
+              "ToolTip": "C:\\Users\\carlo\\Music\\CondominiosMVC\\Controllers\\CobrosController.cs",
+              "RelativeToolTip": "Controllers\\CobrosController.cs",
+              "ViewState": "AgIAANQCAAAAAAAAAAAgwN8CAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-01T19:06:08.211Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\carlo\\Music\\CondominiosMVC\\Views\\Servicios\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Servicios\\Index.cshtml",
+              "ToolTip": "C:\\Users\\carlo\\Music\\CondominiosMVC\\Views\\Servicios\\Index.cshtml",
+              "RelativeToolTip": "Views\\Servicios\\Index.cshtml",
+              "ViewState": "AgIAABAAAAAAAAAAAAAAAC0AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-03-02T00:22:17.444Z"
+              "WhenOpened": "2026-03-02T00:22:37.119Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AuthenticationController.cs",
+              "DocumentMoniker": "C:\\Users\\carlo\\Music\\CondominiosMVC\\Controllers\\AuthenticationController.cs",
+              "RelativeDocumentMoniker": "Controllers\\AuthenticationController.cs",
+              "ToolTip": "C:\\Users\\carlo\\Music\\CondominiosMVC\\Controllers\\AuthenticationController.cs",
+              "RelativeToolTip": "Controllers\\AuthenticationController.cs",
+              "ViewState": "AgIAAC4AAAAAAAAAAAAQwEkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-01T19:20:48.26Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ServiciosController.cs",
+              "DocumentMoniker": "C:\\Users\\carlo\\Music\\CondominiosMVC\\Controllers\\ServiciosController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ServiciosController.cs",
+              "ToolTip": "C:\\Users\\carlo\\Music\\CondominiosMVC\\Controllers\\ServiciosController.cs",
+              "RelativeToolTip": "Controllers\\ServiciosController.cs",
+              "ViewState": "AgIAAAcBAAAAAAAAAAAYwBQBAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-01T19:09:36.825Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\carlo\\Music\\CondominiosMVC\\Views\\Authentication\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Authentication\\Index.cshtml",
+              "ToolTip": "C:\\Users\\carlo\\Music\\CondominiosMVC\\Views\\Authentication\\Index.cshtml",
+              "RelativeToolTip": "Views\\Authentication\\Index.cshtml",
+              "ViewState": "AgIAAGcAAAAAAAAAAAAwwIQAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-01T19:44:13.949Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Web.config",
+              "DocumentMoniker": "C:\\Users\\carlo\\Music\\CondominiosMVC\\Web.config",
+              "RelativeDocumentMoniker": "Web.config",
+              "ToolTip": "C:\\Users\\carlo\\Music\\CondominiosMVC\\Web.config",
+              "RelativeToolTip": "Web.config",
+              "ViewState": "AgIAACgAAAAAAAAAAAAAADsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2026-03-07T17:16:49.354Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Resultado.cshtml",
+              "DocumentMoniker": "C:\\Users\\carlo\\Music\\CondominiosMVC\\Views\\Servicios\\Resultado.cshtml",
+              "RelativeDocumentMoniker": "Views\\Servicios\\Resultado.cshtml",
+              "ToolTip": "C:\\Users\\carlo\\Music\\CondominiosMVC\\Views\\Servicios\\Resultado.cshtml",
+              "RelativeToolTip": "Views\\Servicios\\Resultado.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-01T20:33:56.767Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Mensaje.cshtml",
+              "DocumentMoniker": "C:\\Users\\carlo\\Music\\CondominiosMVC\\Views\\Servicios\\Mensaje.cshtml",
+              "RelativeDocumentMoniker": "Views\\Servicios\\Mensaje.cshtml",
+              "ToolTip": "C:\\Users\\carlo\\Music\\CondominiosMVC\\Views\\Servicios\\Mensaje.cshtml",
+              "RelativeToolTip": "Views\\Servicios\\Mensaje.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-01T20:33:50.974Z"
             },
             {
               "$type": "Document",
@@ -240,205 +325,157 @@
               "RelativeDocumentMoniker": "Views\\Servicios\\Guardar.cshtml",
               "ToolTip": "C:\\Users\\carlo\\Music\\CondominiosMVC\\Views\\Servicios\\Guardar.cshtml",
               "RelativeToolTip": "Views\\Servicios\\Guardar.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGwAAAABAAAAAAAAAA==",
+              "ViewState": "AgIAAFgAAAAAAAAAAAAAAHUAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
               "WhenOpened": "2026-03-01T20:06:06.474Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "Index.cshtml",
-              "DocumentMoniker": "C:\\Users\\carlo\\Music\\CondominiosMVC\\Views\\Servicios\\Index.cshtml",
-              "RelativeDocumentMoniker": "Views\\Servicios\\Index.cshtml",
-              "ToolTip": "C:\\Users\\carlo\\Music\\CondominiosMVC\\Views\\Servicios\\Index.cshtml",
-              "RelativeToolTip": "Views\\Servicios\\Index.cshtml",
-              "ViewState": "AgIAACoAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "DocumentIndex": 10,
+              "Title": "ResultadoAccion.cshtml",
+              "DocumentMoniker": "C:\\Users\\carlo\\Music\\CondominiosMVC\\Views\\Cobros\\ResultadoAccion.cshtml",
+              "RelativeDocumentMoniker": "Views\\Cobros\\ResultadoAccion.cshtml",
+              "ToolTip": "C:\\Users\\carlo\\Music\\CondominiosMVC\\Views\\Cobros\\ResultadoAccion.cshtml",
+              "RelativeToolTip": "Views\\Cobros\\ResultadoAccion.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-03-02T00:22:37.119Z"
+              "WhenOpened": "2026-03-02T00:22:17.444Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "Mensaje.cshtml",
-              "DocumentMoniker": "C:\\Users\\carlo\\Music\\CondominiosMVC\\Views\\Servicios\\Mensaje.cshtml",
-              "RelativeDocumentMoniker": "Views\\Servicios\\Mensaje.cshtml",
-              "ToolTip": "C:\\Users\\carlo\\Music\\CondominiosMVC\\Views\\Servicios\\Mensaje.cshtml",
-              "RelativeToolTip": "Views\\Servicios\\Mensaje.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAGAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-03-01T20:33:50.974Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "Resultado.cshtml",
-              "DocumentMoniker": "C:\\Users\\carlo\\Music\\CondominiosMVC\\Views\\Servicios\\Resultado.cshtml",
-              "RelativeDocumentMoniker": "Views\\Servicios\\Resultado.cshtml",
-              "ToolTip": "C:\\Users\\carlo\\Music\\CondominiosMVC\\Views\\Servicios\\Resultado.cshtml",
-              "RelativeToolTip": "Views\\Servicios\\Resultado.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAGAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-03-01T20:33:56.767Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "_Layout.cshtml",
-              "DocumentMoniker": "C:\\Users\\carlo\\Music\\CondominiosMVC\\Views\\Shared\\_Layout.cshtml",
-              "RelativeDocumentMoniker": "Views\\Shared\\_Layout.cshtml",
-              "ToolTip": "C:\\Users\\carlo\\Music\\CondominiosMVC\\Views\\Shared\\_Layout.cshtml",
-              "RelativeToolTip": "Views\\Shared\\_Layout.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGEAAAAHAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-03-01T19:08:37.51Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 11,
               "Title": "GuardarExito.cshtml",
               "DocumentMoniker": "C:\\Users\\carlo\\Music\\CondominiosMVC\\Views\\Cobros\\GuardarExito.cshtml",
               "RelativeDocumentMoniker": "Views\\Cobros\\GuardarExito.cshtml",
               "ToolTip": "C:\\Users\\carlo\\Music\\CondominiosMVC\\Views\\Cobros\\GuardarExito.cshtml",
               "RelativeToolTip": "Views\\Cobros\\GuardarExito.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAABjAAAAAAAAAA==",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAAAB0AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
               "WhenOpened": "2026-03-02T03:10:30.86Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
+              "DocumentIndex": 12,
               "Title": "Guardar.cshtml",
               "DocumentMoniker": "C:\\Users\\carlo\\Music\\CondominiosMVC\\Views\\Cobros\\Guardar.cshtml",
               "RelativeDocumentMoniker": "Views\\Cobros\\Guardar.cshtml",
               "ToolTip": "C:\\Users\\carlo\\Music\\CondominiosMVC\\Views\\Cobros\\Guardar.cshtml",
               "RelativeToolTip": "Views\\Cobros\\Guardar.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAMgAAAABAAAAAAAAAA==",
+              "ViewState": "AgIAALkAAAAAAAAAAAAAANYAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
               "WhenOpened": "2026-03-01T20:07:40.22Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
+              "DocumentIndex": 13,
               "Title": "Consultar.cshtml",
               "DocumentMoniker": "C:\\Users\\carlo\\Music\\CondominiosMVC\\Views\\Cobros\\Consultar.cshtml",
               "RelativeDocumentMoniker": "Views\\Cobros\\Consultar.cshtml",
               "ToolTip": "C:\\Users\\carlo\\Music\\CondominiosMVC\\Views\\Cobros\\Consultar.cshtml",
               "RelativeToolTip": "Views\\Cobros\\Consultar.cshtml",
-              "ViewState": "AgIAAHcAAAAAAAAAAAAwwIsAAAABAAAAAAAAAA==",
+              "ViewState": "AgIAAHcAAAAAAAAAAAAAAJQAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
               "WhenOpened": "2026-03-01T19:06:50.073Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 10,
+              "DocumentIndex": 14,
               "Title": "_DetalleModal.cshtml",
               "DocumentMoniker": "C:\\Users\\carlo\\Music\\CondominiosMVC\\Views\\Cobros\\_DetalleModal.cshtml",
               "RelativeDocumentMoniker": "Views\\Cobros\\_DetalleModal.cshtml",
               "ToolTip": "C:\\Users\\carlo\\Music\\CondominiosMVC\\Views\\Cobros\\_DetalleModal.cshtml",
               "RelativeToolTip": "Views\\Cobros\\_DetalleModal.cshtml",
-              "ViewState": "AgIAAFcAAAAAAAAAAAAAAEcAAAAqAAAAAAAAAA==",
+              "ViewState": "AgIAAEUAAAAAAAAAAAAAAGIAAAAGAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
               "WhenOpened": "2026-03-01T19:07:38.002Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 11,
+              "DocumentIndex": 15,
               "Title": "Resultado.cshtml",
               "DocumentMoniker": "C:\\Users\\carlo\\Music\\CondominiosMVC\\Views\\Casas\\Resultado.cshtml",
               "RelativeDocumentMoniker": "Views\\Casas\\Resultado.cshtml",
               "ToolTip": "C:\\Users\\carlo\\Music\\CondominiosMVC\\Views\\Casas\\Resultado.cshtml",
               "RelativeToolTip": "Views\\Casas\\Resultado.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAGAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
               "WhenOpened": "2026-03-01T20:20:37.31Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 12,
+              "DocumentIndex": 16,
               "Title": "Mensaje.cshtml",
               "DocumentMoniker": "C:\\Users\\carlo\\Music\\CondominiosMVC\\Views\\Casas\\Mensaje.cshtml",
               "RelativeDocumentMoniker": "Views\\Casas\\Mensaje.cshtml",
               "ToolTip": "C:\\Users\\carlo\\Music\\CondominiosMVC\\Views\\Casas\\Mensaje.cshtml",
               "RelativeToolTip": "Views\\Casas\\Mensaje.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAGAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAGAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
               "WhenOpened": "2026-03-01T20:20:42.226Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 13,
+              "DocumentIndex": 17,
               "Title": "Index.cshtml",
               "DocumentMoniker": "C:\\Users\\carlo\\Music\\CondominiosMVC\\Views\\Casas\\Index.cshtml",
               "RelativeDocumentMoniker": "Views\\Casas\\Index.cshtml",
               "ToolTip": "C:\\Users\\carlo\\Music\\CondominiosMVC\\Views\\Casas\\Index.cshtml",
               "RelativeToolTip": "Views\\Casas\\Index.cshtml",
-              "ViewState": "AgIAADAAAAAAAAAAAAAAABgAAAAVAAAAAAAAAA==",
+              "ViewState": "AgIAABQAAAAAAAAAAAAAADEAAAAGAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
               "WhenOpened": "2026-03-01T19:14:21.68Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 14,
+              "DocumentIndex": 18,
               "Title": "Guardar.cshtml",
               "DocumentMoniker": "C:\\Users\\carlo\\Music\\CondominiosMVC\\Views\\Casas\\Guardar.cshtml",
               "RelativeDocumentMoniker": "Views\\Casas\\Guardar.cshtml",
               "ToolTip": "C:\\Users\\carlo\\Music\\CondominiosMVC\\Views\\Casas\\Guardar.cshtml",
               "RelativeToolTip": "Views\\Casas\\Guardar.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFEAAABgAAAAAAAAAA==",
+              "ViewState": "AgIAAJwAAAAAAAAAAAAAALUAAAARAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
               "WhenOpened": "2026-03-01T19:05:46.414Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 15,
-              "Title": "Index.cshtml",
-              "DocumentMoniker": "C:\\Users\\carlo\\Music\\CondominiosMVC\\Views\\Authentication\\Index.cshtml",
-              "RelativeDocumentMoniker": "Views\\Authentication\\Index.cshtml",
-              "ToolTip": "C:\\Users\\carlo\\Music\\CondominiosMVC\\Views\\Authentication\\Index.cshtml",
-              "RelativeToolTip": "Views\\Authentication\\Index.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAADcAAAAHAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-03-01T19:44:13.949Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 16,
+              "DocumentIndex": 19,
               "Title": "ServicioModel.cs",
               "DocumentMoniker": "C:\\Users\\carlo\\Music\\CondominiosMVC\\Models\\ServicioModel.cs",
               "RelativeDocumentMoniker": "Models\\ServicioModel.cs",
               "ToolTip": "C:\\Users\\carlo\\Music\\CondominiosMVC\\Models\\ServicioModel.cs",
               "RelativeToolTip": "Models\\ServicioModel.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-03-02T00:23:36.92Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 17,
+              "DocumentIndex": 20,
               "Title": "ServicioFormViewModel.cs",
               "DocumentMoniker": "C:\\Users\\carlo\\Music\\CondominiosMVC\\Models\\ServicioFormViewModel.cs",
               "RelativeDocumentMoniker": "Models\\ServicioFormViewModel.cs",
               "ToolTip": "C:\\Users\\carlo\\Music\\CondominiosMVC\\Models\\ServicioFormViewModel.cs",
               "RelativeToolTip": "Models\\ServicioFormViewModel.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAACUAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAUwCcAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-03-01T20:34:27.769Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 18,
+              "DocumentIndex": 21,
               "Title": "ServicioFormModel.cs",
               "DocumentMoniker": "C:\\Users\\carlo\\Music\\CondominiosMVC\\Models\\ServicioFormModel.cs",
               "RelativeDocumentMoniker": "Models\\ServicioFormModel.cs",
               "ToolTip": "C:\\Users\\carlo\\Music\\CondominiosMVC\\Models\\ServicioFormModel.cs",
               "RelativeToolTip": "Models\\ServicioFormModel.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-03-01T20:34:26.631Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 19,
+              "DocumentIndex": 22,
               "Title": "Dropdown.cs",
               "DocumentMoniker": "C:\\Users\\carlo\\Music\\CondominiosMVC\\Models\\Dropdown.cs",
               "RelativeDocumentMoniker": "Models\\Dropdown.cs",
@@ -450,123 +487,99 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 20,
+              "DocumentIndex": 23,
               "Title": "CobrosConsultarViewModel.cs",
               "DocumentMoniker": "C:\\Users\\carlo\\Music\\CondominiosMVC\\Models\\CobrosConsultarViewModel.cs",
               "RelativeDocumentMoniker": "Models\\CobrosConsultarViewModel.cs",
               "ToolTip": "C:\\Users\\carlo\\Music\\CondominiosMVC\\Models\\CobrosConsultarViewModel.cs",
               "RelativeToolTip": "Models\\CobrosConsultarViewModel.cs",
-              "ViewState": "AgIAABIAAAAAAAAAAAAywAAAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAwBQAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-03-01T20:34:25.351Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 21,
+              "DocumentIndex": 24,
               "Title": "CobroModel.cs",
               "DocumentMoniker": "C:\\Users\\carlo\\Music\\CondominiosMVC\\Models\\CobroModel.cs",
               "RelativeDocumentMoniker": "Models\\CobroModel.cs",
               "ToolTip": "C:\\Users\\carlo\\Music\\CondominiosMVC\\Models\\CobroModel.cs",
               "RelativeToolTip": "Models\\CobroModel.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAlAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-03-01T20:34:24.047Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 22,
+              "DocumentIndex": 25,
               "Title": "CobroFormViewModel.cs",
               "DocumentMoniker": "C:\\Users\\carlo\\Music\\CondominiosMVC\\Models\\CobroFormViewModel.cs",
               "RelativeDocumentMoniker": "Models\\CobroFormViewModel.cs",
               "ToolTip": "C:\\Users\\carlo\\Music\\CondominiosMVC\\Models\\CobroFormViewModel.cs",
               "RelativeToolTip": "Models\\CobroFormViewModel.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAACkAAAAuAAAAAAAAAA==",
+              "ViewState": "AgIAABsAAAAAAAAAAAAUwDcAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-03-02T00:23:08.37Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 23,
+              "DocumentIndex": 26,
               "Title": "CobroDetalleViewModel.cs",
               "DocumentMoniker": "C:\\Users\\carlo\\Music\\CondominiosMVC\\Models\\CobroDetalleViewModel.cs",
               "RelativeDocumentMoniker": "Models\\CobroDetalleViewModel.cs",
               "ToolTip": "C:\\Users\\carlo\\Music\\CondominiosMVC\\Models\\CobroDetalleViewModel.cs",
               "RelativeToolTip": "Models\\CobroDetalleViewModel.cs",
-              "ViewState": "AgIAABMAAAAAAAAAAAAcwCEAAAABAAAAAAAAAA==",
+              "ViewState": "AgIAAAUAAAAAAAAAAAA0wCEAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-03-01T20:34:22.713Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 24,
+              "DocumentIndex": 27,
               "Title": "CasaModel.cs",
               "DocumentMoniker": "C:\\Users\\carlo\\Music\\CondominiosMVC\\Models\\CasaModel.cs",
               "RelativeDocumentMoniker": "Models\\CasaModel.cs",
               "ToolTip": "C:\\Users\\carlo\\Music\\CondominiosMVC\\Models\\CasaModel.cs",
               "RelativeToolTip": "Models\\CasaModel.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAABAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwBMAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-03-01T20:34:20.932Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 25,
+              "DocumentIndex": 28,
               "Title": "CasaFormViewModel.cs",
               "DocumentMoniker": "C:\\Users\\carlo\\Music\\CondominiosMVC\\Models\\CasaFormViewModel.cs",
               "RelativeDocumentMoniker": "Models\\CasaFormViewModel.cs",
               "ToolTip": "C:\\Users\\carlo\\Music\\CondominiosMVC\\Models\\CasaFormViewModel.cs",
               "RelativeToolTip": "Models\\CasaFormViewModel.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAACAAAAAAAAAA==",
+              "ViewState": "AgIAABgAAAAAAAAAAAA0wC0AAAArAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-03-01T19:27:04.462Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 26,
-              "Title": "ServiciosController.cs",
-              "DocumentMoniker": "C:\\Users\\carlo\\Music\\CondominiosMVC\\Controllers\\ServiciosController.cs",
-              "RelativeDocumentMoniker": "Controllers\\ServiciosController.cs",
-              "ToolTip": "C:\\Users\\carlo\\Music\\CondominiosMVC\\Controllers\\ServiciosController.cs",
-              "RelativeToolTip": "Controllers\\ServiciosController.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAEAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-01T19:09:36.825Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 27,
-              "Title": "CobrosController.cs",
-              "DocumentMoniker": "C:\\Users\\carlo\\Music\\CondominiosMVC\\Controllers\\CobrosController.cs",
-              "RelativeDocumentMoniker": "Controllers\\CobrosController.cs",
-              "ToolTip": "C:\\Users\\carlo\\Music\\CondominiosMVC\\Controllers\\CobrosController.cs",
-              "RelativeToolTip": "Controllers\\CobrosController.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAEAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-01T19:06:08.211Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 28,
-              "Title": "CasasController.cs",
-              "DocumentMoniker": "C:\\Users\\carlo\\Music\\CondominiosMVC\\Controllers\\CasasController.cs",
-              "RelativeDocumentMoniker": "Controllers\\CasasController.cs",
-              "ToolTip": "C:\\Users\\carlo\\Music\\CondominiosMVC\\Controllers\\CasasController.cs",
-              "RelativeToolTip": "Controllers\\CasasController.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAACAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-01T19:01:05.411Z"
-            },
-            {
-              "$type": "Document",
               "DocumentIndex": 29,
-              "Title": "AuthenticationController.cs",
-              "DocumentMoniker": "C:\\Users\\carlo\\Music\\CondominiosMVC\\Controllers\\AuthenticationController.cs",
-              "RelativeDocumentMoniker": "Controllers\\AuthenticationController.cs",
-              "ToolTip": "C:\\Users\\carlo\\Music\\CondominiosMVC\\Controllers\\AuthenticationController.cs",
-              "RelativeToolTip": "Controllers\\AuthenticationController.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-01T19:20:48.26Z"
+              "Title": "Error.cshtml",
+              "DocumentMoniker": "C:\\Users\\carlo\\Music\\CondominiosMVC\\Views\\Shared\\Error.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\Error.cshtml",
+              "ToolTip": "C:\\Users\\carlo\\Music\\CondominiosMVC\\Views\\Shared\\Error.cshtml",
+              "RelativeToolTip": "Views\\Shared\\Error.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-03T20:39:00.632Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\carlo\\Music\\CondominiosMVC\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\carlo\\Music\\CondominiosMVC\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGEAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-01T19:08:37.51Z"
             },
             {
               "$type": "Document",
@@ -582,7 +595,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 30,
+              "DocumentIndex": 31,
               "Title": "jquery-3.7.0.slim.min.map",
               "DocumentMoniker": "C:\\Users\\carlo\\Music\\CondominiosMVC\\Scripts\\jquery-3.7.0.slim.min.map",
               "RelativeDocumentMoniker": "Scripts\\jquery-3.7.0.slim.min.map",
@@ -603,19 +616,6 @@
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
               "WhenOpened": "2026-03-30T14:45:21.138Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 31,
-              "Title": "Web.config",
-              "DocumentMoniker": "C:\\Users\\carlo\\Music\\CondominiosMVC\\Web.config",
-              "RelativeDocumentMoniker": "Web.config",
-              "ToolTip": "C:\\Users\\carlo\\Music\\CondominiosMVC\\Web.config",
-              "RelativeToolTip": "Web.config",
-              "ViewState": "AgIAACgAAAAAAAAAAAAAADsAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
-              "WhenOpened": "2026-03-07T17:16:49.354Z",
-              "EditorCaption": ""
             },
             {
               "$type": "Document",
@@ -681,10 +681,6 @@
             },
             {
               "$type": "Bookmark",
-              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
-            },
-            {
-              "$type": "Bookmark",
               "Name": "ST:130:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
             },
             {
@@ -706,6 +702,10 @@
             {
               "$type": "Bookmark",
               "Name": "ST:136:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
             }
           ]
         }

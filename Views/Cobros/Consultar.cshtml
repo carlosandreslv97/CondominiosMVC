@@ -5,6 +5,7 @@
     var cultura = new System.Globalization.CultureInfo("es-CR");
 }
 
+<!--Vista para consultar los cobros. Si el usuario es un empleado, se muestra un formulario para filtrar por cliente, año y mes. Luego se muestra una tabla con los cobros que cumplen con los filtros. Cada cobro tiene un enlace para ver su detalle en un modal.-->
 <div class="container">
     <h2>@Model.Titulo</h2>
 
@@ -47,7 +48,11 @@
         <hr />
     }
 
+    <!--Enlace para crear un nuevo cobro, solo visible para empleados..-->
     @Html.ActionLink("Nuevo Cobro", "Guardar", "Cobros", null, new { @class = "btn btn-info mb-3" })
+
+    <!--Si no hay cobros, se muestra un mensaje indicando que no se encontraron resultados.-->
+
 
     <div class="table-responsive">
         <table class="table table-bordered table-striped">
@@ -65,7 +70,7 @@
                 </tr>
             </thead>
             <tbody>
-                @foreach (var c in Model.Cobros)
+                @foreach (var c in Model.Cobros) // Para cada cobro, se muestra una fila con su información. El nombre del mes se obtiene a partir del número de mes utilizando la cultura española de Costa Rica.
                 {
                     var nombreMes = System.Globalization.CultureInfo.CurrentCulture.TextInfo
                         .ToTitleCase(cultura.DateTimeFormat.GetMonthName(c.Mes));
@@ -87,7 +92,8 @@
         </table>
     </div>
 </div>
-
+<!--Modal para mostrar el detalle del cobro. El contenido del modal se carga de forma asíncrona al hacer clic en el enlace "Consultar".
+ Mientras se carga el contenido, se muestra un spinner de carga. Si ocurre un error al cargar el detalle, se muestra un mensaje de error dentro del modal.-->
 <div class="modal fade" id="modalDetalleCobro" tabindex="-1" aria-labelledby="modalDetalleLabel" aria-hidden="true">
     <div class="modal-dialog modal-xl modal-dialog-scrollable">
         <div class="modal-content">
@@ -108,7 +114,9 @@
         </div>
     </div>
 </div>
-
+<!--Script para manejar la carga asíncrona del detalle del cobro en el modal. Se agrega un event listener a cada enlace "Consultar"
+para interceptar el clic, mostrar el modal y cargar el contenido del detalle mediante una petición fetch. Si la petición es exitosa,
+se muestra el contenido en el modal; si ocurre un error, se muestra un mensaje de error dentro del modal..-->
 @section scripts {
     <script>
         document.querySelectorAll('.ver-detalle').forEach(function (link) {
@@ -123,7 +131,7 @@
                 var modal = new bootstrap.Modal(modalEl);
                 modal.show();
 
-                fetch('@Url.Action("DetalleModal", "Cobros")?id=' + idCobro)
+                fetch('@Url.Action("DetalleModal", "Cobros")?id=' + idCobro)// Realiza una petición fetch al servidor para obtener el contenido del detalle del cobro, pasando el ID del cobro como parámetro en la URL.
                     .then(function (response) {
                         if (!response.ok) throw new Error('Error al cargar el detalle.');
                         return response.text();

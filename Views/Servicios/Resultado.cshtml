@@ -1,4 +1,5 @@
 ﻿@{
+    // Establece el título de la página y determina el mensaje a mostrar según el tipo de proceso realizado (crear, editar, inactivar, etc.)
     ViewBag.Title = "Resultado";
     var tipo = (ViewBag.Tipo ?? "").ToString().Trim().ToLowerInvariant();
 
@@ -16,7 +17,7 @@
         mensaje = "El servicio fue inactivado correctamente.";
     }
 }
-
+<!--Vista para mostrar mensajes de éxito al usuario, dependiendo del tipo de proceso que se haya realizado (crear, editar, inactivar, etc.)-->
 <div class="container">
     <h2>Proceso realizado</h2>
     <div class="alert alert-success">@mensaje</div>
